@@ -1,0 +1,130 @@
+{
+ "home": {
+  "updated": 1795887300000,
+  "region": "24217 Schönberg + 50 km",
+  "items": [
+   {
+    "title": "Kieler Weihnachtsdorf",
+    "date": "2026-11-20",
+    "to": "2026-12-23",
+    "place": "Kiel, Innenstadt",
+    "cat": "markt",
+    "desc": "Der große Kieler Weihnachtsmarkt, über mehrere Plätze in der Innenstadt verteilt.",
+    "url": "https://www.festivalsindeutschland.de/festival/kieler-weihnachtsdorf"
+   },
+   {
+    "title": "Stadtwerke Eisfestival",
+    "date": "2026-11-18",
+    "to": "2027-01-17",
+    "place": "Kiel, Germaniahafen",
+    "cat": "sport",
+    "desc": "Eislaufen und Eisstockschießen an der Förde, acht Wochen lang.",
+    "url": "https://kiel-sailing-city.de/en/events/unsere-highlights/stadtwerke-ice-festival"
+   },
+   {
+    "title": "Eisfestival: Kinder-Zeit",
+    "date": "2026-12-09",
+    "time": "15:00",
+    "place": "Kiel, Germaniahafen",
+    "cat": "familie",
+    "desc": "Spezielles Zeitfenster für Kinder bis 12 Jahre (15–17 Uhr).",
+    "url": "https://kiel-sailing-city.de/en/events/unsere-highlights/stadtwerke-ice-festival"
+   },
+   {
+    "title": "Weihnachtsmarkt Schönkirchen",
+    "date": "2026-12-05",
+    "to": "2026-12-06",
+    "place": "Schönkirchen, am Dorfteich",
+    "cat": "markt",
+    "desc": "Dorf-Adventsmarkt mit Anleuchten der Häuser am Samstag. Termin laut Veranstaltungsportal, bitte prüfen.",
+    "url": "https://www.festivalsindeutschland.de/festival/weihnachtsmarkt-schoenkirchen"
+   },
+   {
+    "title": "Home for Christmas – Weihnachtskonzert",
+    "date": "2026-12-13",
+    "time": "17:00",
+    "place": "Marienkirche Schönkirchen",
+    "cat": "kultur",
+    "desc": "Weihnachtskonzert, Tickets über Eventim.",
+    "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/home-for-christmas-weihnachtskonzert-marienkirche-schoenkirchen-schoenkirchen/"
+   },
+   {
+    "title": "Plöner Wintermärchen",
+    "date": "2026-12-12",
+    "to": "2026-12-13",
+    "place": "Plön, Alte Schlossgärtnerei",
+    "cat": "familie",
+    "desc": "Kinderfreundliches Adventsfest mit Märchenlandschaft und kleinem Weihnachtsmarkt.",
+    "url": "https://www.festivalsindeutschland.de/festival/ploener-wintermaerchen"
+   },
+   {
+    "title": "Bowling bei Regenwetter",
+    "date": "2026-11-28",
+    "to": "2026-12-21",
+    "place": "Fun Fabrik Bowling, Kaistraße, Kiel",
+    "cat": "sport",
+    "desc": "Auch Rick's Cafe Bowling (Eckernförder Straße) und Kegelbahnen rund um Kiel – Übersicht im Link.",
+    "url": "https://freizeitmonster.de/blog/kegeln-bowling-kiel"
+   }
+  ]
+ },
+ "trip": {
+  "updated": 1795887300000,
+  "place": "Geilo",
+  "items": [
+   {
+    "title": "Weihnachtsprogramm im Skizentrum",
+    "date": "2026-12-22",
+    "to": "2027-01-03",
+    "place": "SkiGeilo",
+    "cat": "familie",
+    "desc": "Fackelzüge, Weihnachtsmann, Après-Ski und Slalomrennen. Programm 2026 folgt auf der Seite.",
+    "url": "https://www.skigeilo.no/en/travel-inspiration/christmas-holidays"
+   },
+   {
+    "title": "Flutlicht-Skifahren",
+    "date": "2026-12-22",
+    "to": "2027-01-03",
+    "place": "SkiGeilo",
+    "cat": "sport",
+    "desc": "Beleuchtete Pisten jeden Dienstag und Freitag.",
+    "url": "https://www.skigeilo.no/en/travel-inspiration/christmas-holidays"
+   },
+   {
+    "title": "Konzert „Sing Christmas in“",
+    "date": "2026-12-23",
+    "place": "Geilo Kulturkyrkje",
+    "cat": "kultur",
+    "desc": "Weihnachtliches Mitsing-Konzert für Kinder und Erwachsene. Termin bitte prüfen.",
+    "url": "https://www.geilo.com/en/christmas-events-organized-geilo-kulturkyrkje"
+   },
+   {
+    "title": "Hundeschlittenfahrt",
+    "date": "2026-12-22",
+    "to": "2027-01-03",
+    "place": "Geilo",
+    "cat": "natur",
+    "desc": "Touren z.B. bei Geilo Dogsledding oder Geilo Husky Adventure, nach Vereinbarung.",
+    "url": "https://www.geilo.com/en/winter-holiday-program-geilo"
+   },
+   {
+    "title": "Silvester-Fackelzug auf der Piste",
+    "date": "2026-12-31",
+    "time": "15:30",
+    "place": "Slaatta, Havsdalen, Vestlia",
+    "cat": "familie",
+    "desc": "Neujahrs-Tradition: Fackelzüge in allen drei Skigebieten.",
+    "url": "https://www.skigeilo.no/en/new-years-tradition-ski-slopes"
+   },
+   {
+    "title": "Silvester-Dinner im Smakeriet",
+    "date": "2026-12-31",
+    "time": "17:00",
+    "place": "Smakeriet, Geilo",
+    "cat": "essen",
+    "desc": "Menü für Erwachsene und Kinder, Sitzungen 17 und 21 Uhr – rechtzeitig reservieren.",
+    "url": "https://www.geilo.com/en/new-years-eve-dinner-smakeriet"
+   }
+  ]
+ }
+}
