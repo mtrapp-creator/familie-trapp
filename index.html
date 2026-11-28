@@ -170,6 +170,32 @@ nav button.on svg{color:var(--piet)}
 .pend{background:var(--sun);color:var(--navy);border-radius:18px;padding:14px 16px;display:grid;gap:10px}
 .pend .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.pend .row b{flex:1;font-size:17px;min-width:120px}
 .pend .btn{background:var(--navy);color:#fff}.pend .btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.stage{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;max-height:66vh;width:100%;background:#0e1530;box-shadow:0 18px 40px -22px rgba(10,20,60,.75);cursor:zoom-in;isolation:isolate}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
+.stage img.on{opacity:1}
+.stage .shade{position:absolute;inset:auto 0 0 0;height:58%;background:linear-gradient(rgba(5,10,30,0),rgba(5,10,30,.8));pointer-events:none}
+.stage .tagp{position:absolute;top:12px;left:12px;background:var(--sun);color:var(--navy);font-weight:900;font-size:13px;border-radius:999px;padding:5px 12px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.stage .cap{position:absolute;left:16px;right:118px;bottom:14px;color:#fff;font-weight:900;font-size:clamp(18px,4.6vw,24px);line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.55);overflow-wrap:anywhere}
+.stage .cap small{display:block;font-size:14px;font-weight:700;opacity:.88;margin-top:3px}
+.stage .ctl{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}
+.stage .ctl button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.2);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;display:grid;place-items:center;cursor:pointer}
+.stage .ctl button.on{background:var(--sun);color:var(--navy)}
+.stage .ctl svg{width:21px;height:21px}
+.stage .prog{position:absolute;top:0;left:0;height:4px;width:0;background:var(--sun);z-index:2}
+@keyframes prog{from{width:0}to{width:100%}}
+@media(prefers-reduced-motion:no-preference){.stage img.on{animation:kb 16s ease-in-out infinite alternate}@keyframes kb{from{transform:scale(1.01)}to{transform:scale(1.1) translate(-2%,-1.5%)}}}
+.hbtns{display:flex;align-items:center;gap:6px}
+.btn.mini{min-height:38px;padding:0 14px;font-size:15px;border-radius:999px}
+.compose{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:12px;margin-bottom:12px;align-items:center}
+.compose img{width:96px;height:96px;object-fit:cover;border-radius:12px}
+.compose input{width:100%;min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);padding:0 12px;font-size:16px;margin-bottom:8px}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(3,6,18,.96);display:flex;align-items:center;justify-content:center;padding:calc(56px + env(safe-area-inset-top)) 8px calc(90px + env(safe-area-inset-bottom))}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+#lb .lbcap{position:absolute;left:16px;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));color:#fff;font-weight:900;font-size:18px;text-align:center}
+#lb .lbcap small{display:block;font-weight:700;font-size:14px;opacity:.75}
+#lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:50%;width:48px;height:48px;font-size:30px;line-height:1;cursor:pointer}
+#lb .lbx{top:calc(10px + env(safe-area-inset-top));right:12px}
+#lb .lbn{top:50%;transform:translateY(-50%)}#lb .lbp{left:8px}#lb .lbr{right:8px}
 .potw{margin:0;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 1px 0 var(--line),0 10px 28px -18px rgba(20,30,70,.6)}
 .potw img{display:block;width:100%;max-height:62vh;object-fit:cover;background:var(--soft)}
 .potw figcaption{padding:10px 14px;font-weight:800;font-size:16px}
@@ -550,24 +576,66 @@ function weekNo(d=new Date()){const t=new Date(Date.UTC(d.getFullYear(),d.getMon
 const photoSrc=p=>typeof p.url==='string'&&(/^data:image\/(jpeg|png|webp);base64,/.test(p.url)||/^https:\/\//.test(p.url))?p.url:(typeof p.asset==='string'?'/_blob/'+encodeURIComponent(p.asset):'');
 function weekPhoto(){if(!photos.length)return null;const pin=photos.find(p=>p.id===photoPin);if(pin)return pin;const s2=[...photos].sort((a,b)=>a.at-b.at);return s2[(weekNo()+new Date().getFullYear())%s2.length]}
 async function shrink(file){try{const img=await createImageBitmap(file);const k=Math.min(1,1600/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',.85))}catch(e){return file}}
-$('#photoFile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;
-  if(!assetsNS||!db){note('Fotos hochladen können nur eingeladene Bearbeiter.');return}
-  const cap=($('#capIn')&&$('#capIn').value||'').trim().slice(0,80);note('Foto wird hochgeladen …');
-  try{const a=await assetsNS.upload(await shrink(f));await db.collection('photos').add({asset:String(a.id),url:String(a.url||''),caption:cap,by:me||'',at:Date.now()});if($('#capIn'))$('#capIn').value='';note('Foto ist im Familienalbum.')}
-  catch(err){note(err&&err.code==='too_big'?'Das Foto ist zu groß – bitte ein anderes wählen.':err&&err.code==='quota_exceeded'?'Der Speicher ist voll – bitte alte Fotos löschen.':'Hochladen hat nicht geklappt. Bitte nochmal versuchen.')}
-  clearTimeout(window.__nt);window.__nt=setTimeout(()=>{if(canWrite)note('')},5000)});
+/* Upload: erst Foto wählen, dann Vorschau + Bildunterschrift */
+let pendFile=null,pendURL='';
+$('#photoFile').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;
+  if(!assetsNS||!db){note('Fotos hochladen können nur freigegebene Geräte.');return}
+  if(pendURL)URL.revokeObjectURL(pendURL);pendFile=f;pendURL=URL.createObjectURL(f);renderPhoto();setTimeout(()=>{const c=$('#capIn');if(c)c.focus()},50)});
+async function doUpload(){const f=pendFile;if(!f)return;const cap=(($('#capIn')||{}).value||'').trim().slice(0,80);const b=$('#upBtn');if(b){b.disabled=true;b.textContent='Lädt …'}
+  try{const a=await assetsNS.upload(await shrink(f));await db.collection('photos').add({asset:String(a.id),url:String(a.url||''),caption:cap,by:me||'',at:Date.now()});note('Foto ist im Familienalbum.')}
+  catch(err){note(err&&err.code==='too_big'?'Das Foto ist zu groß – bitte ein anderes wählen.':'Hochladen hat nicht geklappt. Bitte nochmal versuchen.')}
+  pendFile=null;if(pendURL)URL.revokeObjectURL(pendURL);pendURL='';renderPhoto();clearTimeout(window.__nt);window.__nt=setTimeout(()=>{if(canWrite)note('')},5000)}
 async function pinPhoto(id){photoPin=id;renderPhoto();try{await db.doc('settings/photo').set({pinned:id||''})}catch(e){note(writeErr(e))}}
-async function delPhoto(x){try{await db.doc('photos/'+x.id).delete();if(assetsNS&&x.asset)try{await assetsNS.delete(x.asset)}catch(e){}selPhoto=null;if(photoPin===x.id)pinPhoto(null)}catch(e){note(writeErr(e))}}
-function renderPhoto(){const box=$('#photo');if(!box)return;const p=weekPhoto(),out=[];resolveNames(photos.map(x=>x.by));
-  out.push(h('div',{class:'hhead'},h('h2',{text:'Bild der Woche'}),photos.length?h('button',{type:'button',class:'lnk',text:showAlbum?'Album schließen':'Album ('+photos.length+') ›',onclick:()=>{showAlbum=!showAlbum;selPhoto=null;renderPhoto()}}):null));
-  if(p)out.push(h('figure',{class:'potw'},h('img',{src:photoSrc(p),alt:p.caption||'Bild der Woche'}),(p.caption||names[p.by])?h('figcaption',{},p.caption||'',names[p.by]?h('span',{text:(p.caption?' · ':'')+'von '+names[p.by]}):null):null));
-  else out.push(h('div',{class:'card'},h('div',{class:'empty',text:'Noch keine Fotos. Ladet eure Lieblingsbilder ins Familienalbum – jede Woche wird automatisch eins zum Bild der Woche.'})));
-  if(showAlbum&&photos.length){out.push(h('div',{class:'album'},photos.map(x=>h('button',{type:'button',class:'thumb'+(p&&x.id===p.id?' cur':'')+(selPhoto&&selPhoto.id===x.id?' sel':''),'aria-label':x.caption||'Foto',onclick:()=>{selPhoto=x;renderPhoto()}},h('img',{src:photoSrc(x),alt:x.caption||'Foto',loading:'lazy'})))));
+async function delPhoto(x){try{await db.doc('photos/'+x.id).delete();selPhoto=null;if(photoPin===x.id)pinPhoto(null)}catch(e){note(writeErr(e))}}
+
+/* Bühne mit Überblendung, Ken-Burns-Zoom und Zufallsmodus */
+const SHUFFLE_MS=8000;let pmode=ls.get('pmode')==='shuffle'?'shuffle':'week',curPhoto=null,shufT=null,stage=null;
+const ICO={shuffle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>',
+  full:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>',
+  next:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>'};
+function icoBtn(k,label,fn,on){const b=h('button',{type:'button','aria-label':label,title:label,class:on?'on':''});b.innerHTML=ICO[k];b.onclick=e=>{e.stopPropagation();fn()};return b}
+function randomPhoto(ex){if(photos.length<2)return photos[0]||null;let x;do{x=photos[Math.floor(Math.random()*photos.length)]}while(ex&&x.id===ex.id);return x}
+function buildStage(){stage=h('div',{class:'stage'},h('img',{alt:''}),h('img',{alt:''}),h('div',{class:'shade'}),h('div',{class:'prog'}),h('span',{class:'tagp'}),h('div',{class:'cap'}),h('div',{class:'ctl'}));
+  stage.addEventListener('click',()=>{if(curPhoto)openLightbox(curPhoto)});return stage}
+function setStage(p,instant){if(!stage)buildStage();curPhoto=p;const imgs=stage.querySelectorAll('img');const on=stage.querySelector('img.on'),off=[...imgs].find(i=>i!==on)||imgs[0];
+  const src=photoSrc(p);if(on&&on.getAttribute('src')===src&&!instant){updateStageText();return}
+  off.onload=()=>{off.classList.add('on');if(on&&on!==off)on.classList.remove('on')};off.src=src;off.alt=p.caption||'Familienfoto';if(off.complete&&off.naturalWidth)off.onload();
+  const pr=stage.querySelector('.prog');pr.style.animation='none';void pr.offsetWidth;pr.style.animation=pmode==='shuffle'&&photos.length>1?'prog '+SHUFFLE_MS+'ms linear':'none';
+  updateStageText()}
+function updateStageText(){if(!stage||!curPhoto)return;const p=curPhoto;
+  stage.querySelector('.tagp').textContent=pmode==='shuffle'?'Zufallsbilder':(photoPin===p.id?'Bild der Woche · fest':'Bild der Woche · KW '+weekNo());
+  const cap=stage.querySelector('.cap');cap.replaceChildren(p.caption||'',names[p.by]?h('small',{text:'von '+names[p.by]}):null);
+  const ctl=stage.querySelector('.ctl');ctl.replaceChildren(...[photos.length>1?icoBtn('shuffle',pmode==='shuffle'?'Zufall aus':'Zufallswiedergabe',toggleShuffle,pmode==='shuffle'):null,
+    pmode==='shuffle'&&photos.length>1?icoBtn('next','Nächstes Bild',()=>{setStage(randomPhoto(curPhoto));restartShuffle()}):null,icoBtn('full','Vollbild',()=>openLightbox(curPhoto))].filter(Boolean))}
+function restartShuffle(){clearInterval(shufT);shufT=null;if(pmode==='shuffle'&&photos.length>1)shufT=setInterval(()=>{if(!document.hidden&&st.tab==='home'&&!$('#lb'))setStage(randomPhoto(curPhoto))},SHUFFLE_MS)}
+function toggleShuffle(){pmode=pmode==='shuffle'?'week':'shuffle';ls.set('pmode',pmode);curPhoto=pmode==='shuffle'?randomPhoto(curPhoto):weekPhoto();restartShuffle();renderPhoto()}
+/* Vollbild mit Wischen */
+function openLightbox(p){const list=[...photos].sort((a,b)=>b.at-a.at);let i=Math.max(0,list.findIndex(x=>x.id===p.id));
+  const img=h('img',{alt:''}),cap=h('div',{class:'lbcap'}),box=h('div',{id:'lb',role:'dialog','aria-label':'Foto im Vollbild'});
+  const show=()=>{const x=list[i];img.src=photoSrc(x);img.alt=x.caption||'Foto';cap.replaceChildren(x.caption||'',names[x.by]?h('small',{text:'von '+names[x.by]+' · '+(i+1)+' / '+list.length}):h('small',{text:(i+1)+' / '+list.length}))};
+  const go=d=>{i=(i+d+list.length)%list.length;show()},close=()=>{box.remove();document.removeEventListener('keydown',key)};
+  const key=e=>{if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)};
+  let x0=null;box.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});box.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)go(dx<0?1:-1)});
+  box.append(img,cap,h('button',{type:'button',class:'lbx','aria-label':'Schließen',text:'×',onclick:close}),
+    list.length>1?h('button',{type:'button',class:'lbn lbp','aria-label':'Vorheriges Foto',text:'‹',onclick:()=>go(-1)}):null,
+    list.length>1?h('button',{type:'button',class:'lbn lbr','aria-label':'Nächstes Foto',text:'›',onclick:()=>go(1)}):null);
+  box.addEventListener('click',e=>{if(e.target===box)close()});document.addEventListener('keydown',key);document.body.appendChild(box);show()}
+function renderPhoto(){const box=$('#photo');if(!box)return;resolveNames(photos.map(x=>x.by));const out=[];const can=canWrite&&db&&assetsNS;
+  out.push(h('div',{class:'hhead'},h('h2',{text:pmode==='shuffle'&&photos.length>1?'Zufallsbilder':'Bild der Woche'}),
+    h('div',{class:'hbtns'},photos.length?h('button',{type:'button',class:'lnk',text:showAlbum?'Album schließen':'Album ('+photos.length+')',onclick:()=>{showAlbum=!showAlbum;selPhoto=null;renderPhoto()}}):null,
+      can?h('button',{type:'button',class:'btn acc mini',text:'+ Foto',onclick:()=>$('#photoFile').click()}):null)));
+  if(pendFile&&can)out.push(h('div',{class:'card compose'},h('img',{src:pendURL,alt:'Vorschau'}),h('div',{},
+    h('input',{id:'capIn',placeholder:'Bildunterschrift (optional)',maxlength:'80','aria-label':'Bildunterschrift',onkeydown:e=>{if(e.key==='Enter')doUpload()}}),
+    h('div',{class:'tact'},h('button',{type:'button',class:'btn acc',id:'upBtn',text:'Ins Album',onclick:doUpload}),h('button',{type:'button',class:'btn ghost',text:'Abbrechen',onclick:()=>{pendFile=null;renderPhoto()}})))));
+  if(photos.length){const want=pmode==='shuffle'?(curPhoto&&photos.some(x=>x.id===curPhoto.id)?photos.find(x=>x.id===curPhoto.id):randomPhoto()):weekPhoto();
+    if(!stage)buildStage();out.push(stage);setStage(want);if(pmode==='shuffle'&&!shufT)restartShuffle();if(pmode!=='shuffle'){clearInterval(shufT);shufT=null}}
+  else out.push(h('div',{class:'card empty-photo'},h('div',{class:'empty',text:'Noch keine Fotos. Ladet eure Lieblingsbilder ins Familienalbum – jede Woche wird automatisch eins zum Bild der Woche, oder ihr lasst sie per Zufall durchlaufen.'})));
+  if(showAlbum&&photos.length){out.push(h('div',{class:'album'},photos.map(x=>h('button',{type:'button',class:'thumb'+(curPhoto&&x.id===curPhoto.id?' cur':'')+(selPhoto&&selPhoto.id===x.id?' sel':''),'aria-label':x.caption||'Foto',onclick:()=>{selPhoto=x;renderPhoto()}},h('img',{src:photoSrc(x),alt:x.caption||'Foto',loading:'lazy'})))));
     if(selPhoto&&canWrite&&db)out.push(h('div',{class:'actions'},
-      h('button',{type:'button',class:'btn acc',text:'Als Bild der Woche',onclick:()=>pinPhoto(selPhoto.id)}),
+      h('button',{type:'button',class:'btn ghost',text:'Ansehen',onclick:()=>openLightbox(selPhoto)}),
+      h('button',{type:'button',class:'btn acc',text:'Als Bild der Woche',onclick:()=>{if(pmode==='shuffle'){pmode='week';ls.set('pmode','week');clearInterval(shufT);shufT=null}pinPhoto(selPhoto.id)}}),
       h('button',{type:'button',class:'btn ghost',text:'Löschen',onclick:e=>{if(e.target.dataset.arm)delPhoto(selPhoto);else{e.target.dataset.arm='1';e.target.textContent='Wirklich löschen?'}}})));
     if(photoPin&&canWrite&&db)out.push(h('p',{class:'hint'},'Bild der Woche ist fest eingestellt. ',h('button',{type:'button',class:'lnk',text:'Wieder jede Woche wechseln',onclick:()=>pinPhoto(null)})))}
-  if(canWrite&&db&&assetsNS)out.push(h('div',{class:'pup'},h('input',{id:'capIn',placeholder:'Bildunterschrift (optional)',maxlength:'80','aria-label':'Bildunterschrift'}),h('button',{type:'button',class:'btn acc',text:'+ Foto',onclick:()=>$('#photoFile').click()})));
   box.replaceChildren(...out)}
 
 /* ---------- Geräte-Freigabe ---------- */
