@@ -1,4 +1,4 @@
-/* Familie Trapp – Plattform-Schicht: Firebase statt Claude.
+/* Family Life – Plattform-Schicht: Firebase statt Claude.
    Stellt window.claude.use('db' | 'user' | 'assets') bereit, damit die App unverändert läuft. */
 (() => {
   const CFG = window.FIREBASE_CONFIG || {};
@@ -34,27 +34,19 @@
       }
       const d = document.createElement('div'); d.id = 'onb';
       d.innerHTML = `<form autocomplete="off">
-        <div class="lg">${LOGO}<h1>Familie Trapp</h1></div>
+        <div class="lg">${LOGO}<h1>Family Life</h1></div>
         <p>Einmal einrichten – danach öffnet sich die App direkt.</p>
         <label>Familiencode<input name="code" required autocapitalize="off" spellcheck="false" placeholder="trapp-…"></label>
         <label>Wer bist du?<input name="name" required maxlength="24" placeholder="Dein Name"></label>
-        <div class="names"></div>
         <div class="err"></div>
         <button class="go" type="submit">Los geht's</button></form>`;
       document.body.appendChild(d);
       const f = d.querySelector('form'), ci = f.code, ni = f.name, err = d.querySelector('.err');
       ci.value = prefCode || ''; ni.value = prefName || ''; if (msg) err.textContent = msg;
-      const box = d.querySelector('.names');
-      for (const n of ['Michi', 'Rieke', 'Lyke', 'Piet']) {
-        const b = document.createElement('button'); b.type = 'button'; b.textContent = n;
-        if (n === ni.value) b.className = 'on';
-        b.onclick = () => { ni.value = n; box.querySelectorAll('button').forEach(x => x.className = x === b ? 'on' : ''); };
-        box.appendChild(b);
-      }
       f.onsubmit = e => {
         e.preventDefault();
         const code = ci.value.trim().toLowerCase(), name = ni.value.trim().slice(0, 24);
-        if (!/^[a-z0-9-]{8,40}$/.test(code)) { err.textContent = 'Bitte den Familiencode genau so eingeben, wie Michi ihn geschickt hat.'; return; }
+        if (!/^[a-z0-9-]{8,40}$/.test(code)) { err.textContent = 'Bitte den Familiencode genau so eingeben, wie du ihn bekommen hast.'; return; }
         if (!name) { err.textContent = 'Bitte deinen Namen eingeben.'; return; }
         d.remove(); resolve({ code, name });
       };
@@ -64,10 +56,22 @@
 
   function fail(text) {
     const d = document.createElement('div'); d.id = 'onb';
-    d.innerHTML = `<form><div class="lg">${LOGO}<h1>Familie Trapp</h1></div><p></p></form>`;
+    d.innerHTML = `<form><div class="lg">${LOGO}<h1>Family Life</h1></div><p></p></form>`;
     d.querySelector('p').textContent = text;
     if (!document.getElementById('onbcss')) { const st = document.createElement('style'); st.id = 'onbcss'; st.textContent = css; document.head.appendChild(st); }
     document.body.appendChild(d);
+  }
+
+  function pendingScreen(name, onReset) {
+    if (!document.getElementById('onbcss')) { const st = document.createElement('style'); st.id = 'onbcss'; st.textContent = css; document.head.appendChild(st); }
+    const d = document.createElement('div'); d.id = 'onb';
+    d.innerHTML = `<form><div class="lg">${LOGO}<h1>Family Life</h1></div>
+      <p class="pt"></p><p>Ein Familienmitglied, das die App schon nutzt, sieht jetzt auf der Startseite eine Anfrage und muss dieses Gerät einmal <b>freigeben</b>. Danach öffnet sich die App hier von selbst.</p>
+      <button class="go" type="button">Name oder Code ändern</button></form>`;
+    d.querySelector('.pt').textContent = 'Hallo ' + name + '! Dieses Gerät wartet auf Freigabe.';
+    d.querySelector('.go').onclick = onReset;
+    document.body.appendChild(d);
+    return d;
   }
 
   async function toDataURL(blob) {
@@ -97,8 +101,24 @@
     try { uid = (await firebase.auth().signInAnonymously()).user.uid; }
     catch (e) { fail('Anmeldung fehlgeschlagen. Bitte Internetverbindung prüfen und die App neu öffnen.'); return null; }
     const pre = 'fam/' + code + '/';
-    fs.doc(pre + 'members/' + uid).set({ name, at: Date.now() }, { merge: true }).catch(() => {});
-    fs.collection(pre + 'members').onSnapshot(s => s.docs.forEach(d => { members[d.id] = (d.data() || {}).name || ''; }), () => {});
+    const memRef = fs.doc(pre + 'members/' + uid);
+    let mine = null, admin = false;
+    try { const g = await memRef.get(); mine = g.exists ? g.data() : null; } catch (e) {}
+    try {
+      if (!mine) { await memRef.set({ name, at: Date.now(), approved: false }); mine = { name, approved: false }; }
+      else if (mine.name !== name) await memRef.update({ name, at: Date.now() });
+    } catch (e) {}
+    try { admin = (await fs.doc(pre + 'admins/' + uid).get()).exists; } catch (e) {}
+    if (!(mine && mine.approved === true) && !admin) {
+      pendingScreen(name, async () => { store.set('name', ''); location.reload(); });
+      memRef.onSnapshot(s => { const v = s.exists ? s.data() : null; if (v && v.approved === true) location.reload(); }, () => {});
+      return null;
+    }
+    let memCb = null, memList = [];
+    fs.collection(pre + 'members').onSnapshot(s => {
+      memList = s.docs.map(d => { const v = d.data() || {}; members[d.id] = v.name || ''; return { uid: d.id, name: v.name || '', approved: v.approved === true, at: +v.at || 0 }; });
+      if (memCb) memCb(memList);
+    }, () => {});
     const db = { doc: p => fs.doc(pre + p), collection: p => fs.collection(pre + p) };
     const user = {
       id: async () => uid,
@@ -117,19 +137,22 @@
       upload: async blob => ({ id: 'p' + Date.now().toString(36), url: await compress(blob) }),
       delete: async () => {}
     };
-    ctx = { db, user, assets, code, name, uid, fs, pre };
+    ctx = { db, user, assets, code, name, uid, fs, pre, admin, onMembers: cb => { memCb = cb; cb(memList); } };
     return ctx;
   }
 
   window.FAM = {
-    info: () => ctx ? { name: ctx.name, code: ctx.code } : null,
+    info: () => ctx ? { name: ctx.name, code: ctx.code, uid: ctx.uid, admin: ctx.admin } : null,
+    onMembers(cb) { if (ctx) ctx.onMembers(cb); },
+    async approve(uid) { if (ctx) await ctx.fs.doc(ctx.pre + 'members/' + uid).update({ approved: true, approvedBy: ctx.uid }); },
+    async reject(uid) { if (ctx) await ctx.fs.doc(ctx.pre + 'members/' + uid).delete(); },
     async rename() {
       if (!ctx) return;
       const r = await ask(ctx.code, ctx.name);
       store.set('name', r.name);
       if (r.code !== ctx.code) { store.set('code', r.code); location.reload(); return; }
       ctx.name = r.name;
-      await ctx.fs.doc(ctx.pre + 'members/' + ctx.uid).set({ name: r.name, at: Date.now() }, { merge: true });
+      await ctx.fs.doc(ctx.pre + 'members/' + ctx.uid).update({ name: r.name, at: Date.now() });
       location.reload();
     },
     async importData(json) {

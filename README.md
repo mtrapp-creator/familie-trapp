@@ -1,4 +1,4 @@
-# Familie Trapp – Familien-App
+# Family Life – Familien-App
 
 Kalender, Stundenpläne, Einkaufs- & Urlaubslisten, Familienchat, Bild der Woche,
 Wetter (Geilo, Heidkate, Hvide Sande), Veranstaltungstipps und Supermarkt-Angebote.
