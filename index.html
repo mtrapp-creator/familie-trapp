@@ -653,7 +653,7 @@ function syncFeed(){if(!db||!canWrite||!got.has('e')||!got.has('i'))return;
   const trips=events.filter(e=>e.kind==='urlaub'&&(e.to||e.from)>=TODAY).sort(byStart).slice(0,5).map(e=>({title:e.title,from:e.from,to:e.to||''}));
   const w=Array.isArray(watch)?watch.filter(x=>typeof x==='string'):DEFAULT_WATCH;
   const sNew=JSON.stringify({food,trips,watch:w});if(sNew===lastFeed)return;lastFeed=sNew;
-  clearTimeout(feedT);feedT=setTimeout(()=>{db.doc('pub/feed').set({...JSON.parse(sNew),at:Date.now()}).catch(()=>{})},2500)}
+  clearTimeout(feedT);feedT=setTimeout(()=>{db.doc('pub/feed').set({...JSON.parse(sNew),at:Date.now()},{merge:true}).catch(()=>{})},2500)}
 
 /* ---------- Home ---------- */
 function goCal(day){const d=parse(day)||new Date();cal.sel=day||TODAY;cal.y=d.getFullYear();cal.m=d.getMonth();setTab('cal');renderCal();APP.scrollTo(0,0)}
@@ -682,7 +682,7 @@ function dealsFor(text){const n=norm(text);if(n.length<3)return[];const toks=n.s
   return validDeals().filter(x=>{const c=norm(x.cat),pr=norm(x.product);return c===n||toks.some(w=>pr.includes(w)||c.includes(w))}).sort((a,b)=>priceNum(a.price)-priceNum(b.price))}
 function renderDeals(){const box=$('#deals');if(!box)return;
   const W=Array.isArray(watch)?watch.filter(x=>typeof x==='string'):DEFAULT_WATCH;
-  const items=validDeals();
+  const all=validDeals(),items=all.filter(x=>x.cat!=='Katalog'),nCat=all.length-items.length;
   const out=[h('div',{class:'hhead'},h('h2',{text:'Angebote der Woche'})),
     h('div',{class:'stores'},Object.values(STORES).map(st=>h('a',{class:'store',href:st.url,target:'_blank',rel:'noopener'},st.name,h('small',{text:'Prospekt öffnen ›'}))))];
   if(items.length){const groups={};for(const x of items){const g=typeof x.cat==='string'&&x.cat?x.cat:'Sonstiges';(groups[g]=groups[g]||[]).push(x)}
@@ -694,21 +694,21 @@ function renderDeals(){const box=$('#deals');if(!box)return;
         h('div',{class:'dact'},canWrite&&db?h('button',{type:'button',class:'btn ghost',text:'+ Einkaufsliste',onclick:async e=>{const b=e.target;b.disabled=true;
           try{await db.collection('items').add({list:'food',text:(x.product+' – '+st.name+' '+String(x.price||'')).slice(0,120),done:false,by:me||'',at:Date.now()});b.textContent='✓ auf der Liste'}catch(err){b.disabled=false;note(writeErr(err))}}}):null,
           h('a',{class:'btn ghost',href:url,target:'_blank',rel:'noopener',text:'Prospekt'})))})])));
-  }else out.push(h('div',{class:'card'},h('div',{class:'empty',text:'Noch keine Treffer. Die Suche läuft täglich um 6:37 und 12:37 Uhr für eure Merkliste und alles auf der Lebensmittelliste – bis dahin über die Prospekt-Knöpfe stöbern.'})));
+  }else out.push(h('div',{class:'card'},h('div',{class:'empty',text:'Noch keine Treffer zur Merkliste. Die Suche läuft stündlich von 7 bis 21 Uhr, sobald sich eure Liste ändert – bis dahin über die Prospekt-Knöpfe stöbern.'})));
   out.push(h('div',{class:'lbl',style:'margin-top:14px'},'Merkliste – danach wird immer gesucht (plus alles auf der Lebensmittelliste)'));
   out.push(h('div',{class:'watch'},W.map(w=>h('span',{class:'wchip'},w,canWrite&&db?h('button',{type:'button','aria-label':w+' entfernen',text:'×',onclick:()=>saveWatch(W.filter(x=>x!==w))}):null)),
     canWrite&&db?h('form',{class:'wadd',onsubmit:e=>{e.preventDefault();const v=e.target.querySelector('input').value.trim().slice(0,40);if(v&&!W.includes(v))saveWatch([...W,v])}},h('input',{placeholder:'z. B. Lavazza','aria-label':'Produkt zur Merkliste'}),h('button',{class:'btn ghost',type:'submit',text:'+'})):null));
-  if(canWrite&&db){const run=checkRunning();out.push(h('button',{type:'button',class:'btn acc checkbtn',disabled:run?'':null,text:run?'Suche läuft … (gestartet '+hm(new Date(lastCheck))+' Uhr)':'Angebote prüfen',onclick:e=>checkNow(e.currentTarget)}))}
-  out.push(h('p',{class:'hint',text:'Angebote ohne Gewähr, aus Prospekt-Portalen gesammelt'+(deals&&+deals.updated?' · Stand '+new Date(+deals.updated).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'long'}):'')+'. Preise im Prospekt prüfen.'}));
+  if(canWrite&&db){const run=checkRunning();out.push(h('button',{type:'button',class:'btn acc checkbtn',disabled:run?'':null,text:run?'Angefragt um '+hm(new Date(lastCheck))+' Uhr – kommt mit der nächsten Suche':'Angebote prüfen',onclick:e=>checkNow(e.currentTarget)}))}
+  out.push(h('p',{class:'hint',text:'Angebote ohne Gewähr, aus Prospekt-Portalen gesammelt'+(deals&&+deals.updated?' · Stand '+new Date(+deals.updated).toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'long'})+', '+hm(new Date(+deals.updated))+' Uhr':'')+(nCat?' · '+nCat+' weitere Angebote im Katalog für Sofort-Treffer auf der Liste':'')+'. Preise im Prospekt prüfen.'}));
   box.replaceChildren(...out)}
 const DEAL_TRIGGER='trig_01N6fiu4L9kEKtWQabeCSDvt';let lastCheck=0;
-function checkRunning(){return lastCheck&&Date.now()-lastCheck<12*60e3&&!(deals&&+deals.updated>lastCheck)}
-async function checkNow(btn){const now=Date.now();
-  if(checkRunning()){note('Die Suche läuft gerade – die Treffer erscheinen in ein paar Minuten von selbst.');return}
-  btn.disabled=true;btn.textContent='Starte Suche …';let ok=false;
-  try{const m=await claude.use('mcp');if(m){await m.callTool('Claude Code Remote','fire_trigger',{trigger_id:DEAL_TRIGGER,text:'Manuell aus der Familien-App gestartet.'});ok=true}}catch(e){}
-  lastCheck=ok?now:0;try{await db.doc('info/dealsRequest').set({at:now,by:me||'',fired:ok})}catch(e){}
-  note(ok?'Angebotssuche gestartet – das dauert etwa 3–5 Minuten, die Treffer erscheinen dann automatisch.':'Anfrage gespeichert – die nächste Angebotssuche (6:37 oder 12:37 Uhr) prüft eure Liste. Neue Einträge sind dann mit dabei.');
+function checkRunning(){return lastCheck&&Date.now()-lastCheck<90*60e3&&!(deals&&+deals.updated>lastCheck)}
+async function checkNow(btn){const now=Date.now();if(checkRunning())return;
+  btn.disabled=true;btn.textContent='Frage an …';
+  try{await db.doc('pub/feed').set({req:now},{merge:true});await db.doc('info/dealsRequest').set({at:now,by:me||''});lastCheck=now;
+    const nx=new Date();nx.setMinutes(7,0,0);if(nx<=new Date())nx.setHours(nx.getHours()+1);if(nx.getHours()>21||nx.getHours()<7){nx.setDate(nx.getDate()+(nx.getHours()>21?1:0));nx.setHours(7,7,0,0)}
+    note('Angefragt – die nächste Suche um '+hm(nx)+' Uhr prüft eure Liste, die Treffer erscheinen dann von selbst (dauert ein paar Minuten).')}
+  catch(e){note(writeErr(e))}
   clearTimeout(window.__nt);window.__nt=setTimeout(()=>{if(canWrite)note('')},9000);renderDeals();APP.scrollTo(0,0)}
 async function saveWatch(list){watch=list;renderDeals();try{await db.doc('settings/watch').set({items:list.slice(0,30)})}catch(e){note(writeErr(e))}}
 
@@ -759,7 +759,7 @@ function renderLists(){
   const d=mine.filter(i=>i.done).length,cb=$('#clearDone');cb.textContent='Erledigte entfernen ('+d+')';cb.style.display=d&&canWrite?'':'none';
 }
 $('#addForm').addEventListener('submit',async e=>{e.preventDefault();const inp=$('#addInput'),t=inp.value.trim().slice(0,120);if(!t||!db)return;inp.value='';
-  if(st.list==='food'){const m=dealsFor(t);note(m.length?'Angebot gefunden: '+m[0].product+' '+String(m[0].price||'')+' bei '+STORES[m[0].store].name+'.':'„'+t+'“ wird bei der nächsten Angebotssuche (6:37 und 12:37 Uhr) mitgeprüft.');clearTimeout(window.__nt);window.__nt=setTimeout(()=>{if(canWrite)note('')},6000)}
+  if(st.list==='food'){const m=dealsFor(t);note(m.length?'Angebot gefunden: '+m[0].product+' '+String(m[0].price||'')+' bei '+STORES[m[0].store].name+'.':'„'+t+'“ wird bei der nächsten stündlichen Angebotssuche mitgeprüft.');clearTimeout(window.__nt);window.__nt=setTimeout(()=>{if(canWrite)note('')},6000)}
   try{await db.collection('items').add({list:st.list,...(st.list==='trip'?{sub:st.sub}:{}),text:t,done:false,by:me||'',at:Date.now()})}catch(err){inp.value=t;note(writeErr(err))}});
 async function toggle(i){try{await db.doc('items/'+i.id).update({done:!i.done})}catch(e){note(writeErr(e))}}
 async function del(id){try{await db.doc('items/'+id).delete()}catch(e){note(writeErr(e))}}
@@ -811,7 +811,7 @@ function lost(e){if(e&&e.code==='revoked')note('Der Zugriff auf die Familien-App
   db.doc('settings/app').onSnapshot(d=>{const v=d.exists?d.data():null;const k=v&&typeof v.scene==='string'&&(v.scene==='auto'||SCENES[v.scene])?v.scene:'auto';if(k!==chosen){chosen=k;renderScene();renderMotif()}},()=>{});
   db.collection('photos').orderBy('at','desc').limit(300).onSnapshot(sn=>{photos=sn.docs.map(d=>{const v=d.data()||{};return{id:d.id,asset:typeof v.asset==='string'?v.asset:'',url:typeof v.url==='string'?v.url:'',caption:typeof v.caption==='string'?v.caption:'',by:typeof v.by==='string'?v.by:'',at:+v.at||0}}).filter(x=>photoSrc(x));if(selPhoto&&!photos.some(x=>x.id===selPhoto.id))selPhoto=null;renderPhoto()},()=>{});
   db.doc('settings/photo').onSnapshot(d=>{const v=d.exists?d.data():null;photoPin=v&&typeof v.pinned==='string'&&v.pinned?v.pinned:null;renderPhoto()},()=>{});
-  db.doc('info/dealsRequest').onSnapshot(d=>{const v=d.exists?d.data():null;lastCheck=v&&v.fired?+v.at||0:0;renderDeals()},()=>{});
+  db.doc('info/dealsRequest').onSnapshot(d=>{const v=d.exists?d.data():null;lastCheck=v?+v.at||0:0;renderDeals()},()=>{});
   db.doc('settings/watch').onSnapshot(d=>{const v=d.exists?d.data():null;watch=v&&Array.isArray(v.items)?v.items:null;syncFeed();renderDeals()},()=>{});
   db.collection('events').onSnapshot(s=>{events=s.docs.map(d=>{const v=d.data()||{};return{id:d.id,title:S(v.title),kind:S(v.kind)||'termin',who:S(v.who)||'all',from:S(v.from),to:S(v.to),time:S(v.time)}}).filter(e=>parse(e.from));arrived('e',s);syncFeed();renderScene();renderHome();renderInfo();renderTips();renderCal()},lost);
   db.collection('plans').onSnapshot(s=>{for(const d of s.docs){const v=d.data();if(KIDS.some(k=>k.id===d.id))plans[d.id]=v}arrived('p',s);renderHome();if(!st.edit)renderPlan()},lost);
