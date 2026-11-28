@@ -726,7 +726,7 @@ function writeErr(e){const c=e&&e.code;
   return 'Speichern hat nicht geklappt. Bitte gleich nochmal versuchen.'}
 function renderAll(){renderScene();renderPhoto();renderHome();renderDeals();renderInfo();renderTips();renderCal();renderPlan();renderLists();renderChat();badge()}
 const got=new Set();
-function arrived(key,snap){if(!snap.metadata.fromCache){got.add(key);if(got.size>=4&&!got.has('ok')){got.add('ok');clearTimeout(timer);if(canWrite)note('')}}}
+function arrived(key,snap){{got.add(key);if(got.size>=4&&!got.has('ok')){got.add('ok');clearTimeout(timer);if(canWrite)note('')}}}
 function lost(e){if(e&&e.code==='revoked')note('Der Zugriff auf die Familien-App wurde beendet.');else note('Die Verbindung ist unterbrochen. Bitte Seite später neu öffnen.')}
 (async()=>{
   renderAll();setTab(st.tab);
