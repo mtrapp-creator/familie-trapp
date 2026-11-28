@@ -112,6 +112,10 @@
     if (!(mine && mine.approved === true) && !admin) {
       pendingScreen(name, async () => { store.set('name', ''); location.reload(); });
       memRef.onSnapshot(s => { const v = s.exists ? s.data() : null; if (v && v.approved === true) location.reload(); }, () => {});
+      // Falls die App im Hintergrund war: beim Zurückkehren erneut prüfen
+      const recheck = async () => { try { const g = await memRef.get({ source: 'server' }); if (g.exists && g.data().approved === true) location.reload(); } catch (e) {} };
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) recheck(); });
+      setInterval(recheck, 15000);
       return null;
     }
     let memCb = null, memList = [];
