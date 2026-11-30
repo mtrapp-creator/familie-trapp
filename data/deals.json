@@ -1,1 +1,2139 @@
-{"updated": 0, "items": []}
+{
+ "updated": 1796062749682,
+ "catalogDay": "2026-11-30",
+ "sig": "",
+ "items": [
+  {
+   "product": "Gourmet Kaffee ganze Bohnen",
+   "price": "10,99 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Konditor-Torte (Schoko-Marzipan oder Praliné)",
+   "price": "4,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Gourmet Panettone (klassisch oder Schoko)",
+   "price": "5,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Gourmet Butter-Florentiner mit Mandeln und Haselnüssen",
+   "price": "3,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Trüffel-Pralinen (mit oder ohne Alkohol)",
+   "price": "2,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Schoko-Datteln mit ganzer Mandel",
+   "price": "2,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Schokoladentaler",
+   "price": "1,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Haribo X-Mas Mix Fruchtgummi",
+   "price": "2,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Wintertraum Schokokugeln",
+   "price": "1,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Milka Weihnachtsmischung Beutel",
+   "price": "2,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Choceur Weihnachtssortiment",
+   "price": "1,69 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-30-11-2026-highlights-auf-einen-blick-entdecken/"
+  },
+  {
+   "product": "Mini-Roma-Rispentomaten 300 g",
+   "price": "2,22 €",
+   "old": "2,59 €",
+   "size": "300 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Schinkengulasch 500 g",
+   "price": "2,59 €",
+   "old": "3,79 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Wintertraum Weihnachtsmischung 200 g",
+   "price": "1,79 €",
+   "size": "200 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Milka Weihnachtsmann, versch. Sorten",
+   "price": "1,29 €",
+   "old": "2,99 €",
+   "size": "90/95 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Trader Joe's Walnüsse 1 kg",
+   "price": "3,49 €",
+   "old": "4,49 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Trader Joe's Haselnüsse",
+   "price": "2,99 €",
+   "old": "3,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Orangen 3 kg Netz",
+   "price": "2,99 €",
+   "size": "3 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Clementinen 2 kg Netz",
+   "price": "2,49 €",
+   "size": "2 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Philadelphia Frischkäsezubereitung, versch. Sorten",
+   "price": "0,89 €",
+   "old": "2,29 €",
+   "size": "195 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Corny Müsliriegel, versch. Sorten",
+   "price": "1,59 €",
+   "old": "2,39 €",
+   "size": "175 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Tassimo Kaffeekapseln, versch. Sorten",
+   "price": "3,69 €",
+   "old": "6,99 €",
+   "size": "163/204 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://prospektderwoche.de/prospekt/aldi-nord-prospekt-30-11-2026-05-12-2026"
+  },
+  {
+   "product": "Speisemöhren",
+   "price": "1,29 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://rabatprospekt.de/aldi-nord-prospekt-ab-30-11-2026-aktuelle-ab-montag-1/"
+  },
+  {
+   "product": "Rucola",
+   "price": "0,69 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://rabatprospekt.de/aldi-nord-prospekt-ab-30-11-2026-aktuelle-ab-montag-1/"
+  },
+  {
+   "product": "Zucchini",
+   "price": "1,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://rabatprospekt.de/aldi-nord-prospekt-ab-30-11-2026-aktuelle-ab-montag-1/"
+  },
+  {
+   "product": "Speisekartoffeln 5 kg",
+   "price": "2,99 €",
+   "size": "5 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://rabatprospekt.de/aldi-nord-prospekt-ab-30-11-2026-aktuelle-ab-montag-1/"
+  },
+  {
+   "product": "Aldiamo Äpfel",
+   "price": "1,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Avocados",
+   "price": "1,59 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Lachsfiletportionen XXL",
+   "price": "9,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Gemischtes Hackfleisch XXL",
+   "price": "4,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Milsani Maasdammer",
+   "price": "2,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Popp Brotaufstrich",
+   "price": "1,89 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Herta Fleischwurst",
+   "price": "2,69 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "TUC Original",
+   "price": "1,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Langnese Magnum Stieleis",
+   "price": "2,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Speisezeit Wildspezialitäten",
+   "price": "3,69 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Bastei Eierlikör Advocaat",
+   "price": "4,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Osborne Veterano/103",
+   "price": "8,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Gourmet Feinste Belgische Pralinen",
+   "price": "4,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Handgelegter Kochschinken",
+   "price": "1,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Gourmet Senfsauce",
+   "price": "1,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Gourmet Festtagssauce",
+   "price": "1,19 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Trader Joe's Jumbo-Erdnüsse XXL",
+   "price": "3,69 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/aldi-nord-prospekt-3919385"
+  },
+  {
+   "product": "Pepsi / Schwip Schwap",
+   "price": "0,69 €",
+   "old": "1,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Rembrandt Rum",
+   "price": "11,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Gorbatschow Wodka",
+   "price": "5,99 €",
+   "old": "9,79 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Gourmet Tête de Moine",
+   "price": "11,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "YouCook Fertiggericht",
+   "price": "3,79 €",
+   "old": "4,79 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Barilla Sauce",
+   "price": "1,49 €",
+   "old": "3,19 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Kaninchen",
+   "price": "10,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/aldi-nord/angebote"
+  },
+  {
+   "product": "Deluxe Pizza, versch. Sorten (TK, mit Lidl Plus)",
+   "price": "3,29 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Deluxe Frische gefüllte Eierteigware",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Deluxe Pesto, versch. Sorten",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Deluxe Stracciatella di Burrata",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Deluxe Gehobelter Parmigiano Reggiano",
+   "price": "2,69 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Deluxe Tête de Moine AOP mit Fleurolle",
+   "price": "12,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Deluxe Carpaccio vom Rind mit Parmigiano Reggiano",
+   "price": "3,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Smarties Riesenrolle 120 g",
+   "price": "1,49 €",
+   "size": "120 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Favorina Kleiner Weihnachtsmann 75 g",
+   "price": "0,79 €",
+   "size": "75 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Favorina Weihnachtsmänner, versch. Sorten 130 g",
+   "price": "1,59 €",
+   "size": "130 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Favorina Weihnachtsmann 200 g",
+   "price": "1,79 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Ferrero Küsschen",
+   "price": "4,29 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Raffaello Geschenkpackung 120 g",
+   "price": "5,99 €",
+   "size": "120 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-30-11-2026-edler-genuss-und-warme-fashion/"
+  },
+  {
+   "product": "Galiamelone (Brasilien, Kl. I)",
+   "price": "1,99 €",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.lidl.de/c/indexangebote"
+  },
+  {
+   "product": "Paulaner Spezi",
+   "price": "ab 7,49 €",
+   "old": "11,39 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Jacobs Tassimo",
+   "price": "4,29 €",
+   "old": "6,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Chianti Classico Riserva DOCG",
+   "price": "5,99 €",
+   "old": "9,99 €",
+   "size": "0,75 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Kaiserbrötchen",
+   "price": "0,38 €",
+   "old": "0,57 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Deutsche Speisekartoffeln, vorwiegend festkochend",
+   "price": "2,29 €",
+   "size": "2,5 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Milbona Käse-Snack",
+   "price": "ab 1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Montepulciano d'Abruzzo DOC",
+   "price": "4,99 €",
+   "size": "0,75 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Favorina Butter- & Schokolade-Mürbegebäck",
+   "price": "4,79 €",
+   "size": "750 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/lidl"
+  },
+  {
+   "product": "Milka Torte",
+   "price": "4,44 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Favorina Lübecker Edelmarzipan Weihnachtsmänner",
+   "price": "1,99 €",
+   "size": "100 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Aoste Stickado",
+   "price": "1,79 €",
+   "old": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Burger Gnocchi XXL",
+   "price": "3,49 €",
+   "old": "4,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Nescafé Classic",
+   "price": "ab 4,99 €",
+   "old": "8,99 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Ferrero Die Besten Geschenk",
+   "price": "5,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Wiesbauer Fleischwurstaufschnitt",
+   "price": "1,49 €",
+   "old": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Chester's Mega Balls",
+   "price": "1,29 €",
+   "old": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Deluxe Kochschinken",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Favorina Weihnachtsfiguren",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Nestlé Smarties",
+   "price": "1,99 €",
+   "old": "3,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Bioland Käse",
+   "price": "3,09 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Fin Carré Tafelschokolade Nusskracher",
+   "price": "0,99 €",
+   "old": "1,19 €",
+   "size": "100 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Deluxe Le Gruyère",
+   "price": "3,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Milka MMMAX",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Deluxe Weicher Torrone",
+   "price": "1,99 €",
+   "size": "100 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Tillman's Toasty",
+   "price": "2,79 €",
+   "old": "3,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "Milbona Dessert-Spezialitäten",
+   "price": "2,99 €",
+   "size": "500 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/angebote/lebensmittel/lidl"
+  },
+  {
+   "product": "EDEKA Bio Mini Pflaumentomaten",
+   "price": "1,49 €",
+   "old": "1,69 €",
+   "size": "1 kg = 5,96 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Miree Frischkäsevariation",
+   "price": "0,99 €",
+   "old": "1,89 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Thomy Les Sauces Béarnaise",
+   "price": "0,99 €",
+   "old": "1,69 €",
+   "size": "1 l = 3,96 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Maggi 5 Minuten Terrine (versch. Sorten)",
+   "price": "0,99 €",
+   "old": "1,49 €",
+   "size": "41–70 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Salakis Schafskäse Natur",
+   "price": "2,22 €",
+   "old": "3,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Müller Müllermilch",
+   "price": "ab 0,59 €",
+   "old": "1,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "EDEKA Salatgurke",
+   "price": "0,69 €",
+   "old": "0,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "EDEKA Zucchini",
+   "price": "0,79 €",
+   "old": "0,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Jingold Kiwi Rot Jumbo",
+   "price": "1,00 €",
+   "old": "1,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Herta Finesse Hähnchen Sweet Chili",
+   "price": "1,39 €",
+   "old": "2,79 €",
+   "size": "1 kg = 13,90 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Abraham Katenschinken",
+   "price": "2,29 €",
+   "old": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Gut & Günstig Hähnchenflügel",
+   "price": "2,79 €",
+   "old": "3,19 €",
+   "size": "1 kg = 5,07 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Dallmayr Prodomo Bohnenkaffee",
+   "price": "6,99 €",
+   "old": "9,99 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Lindt Weihnachtsmann",
+   "price": "ab 1,99 €",
+   "old": "3,69 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Grünländer Schnittkäse Leicht",
+   "price": "1,49 €",
+   "old": "2,69 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "EDEKA Regional Speisekartoffeln",
+   "price": "2,49 €",
+   "old": "2,99 €",
+   "size": "1 kg = 1,24 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Storck Toffifee White Chocolate",
+   "price": "0,99 €",
+   "old": "1,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Lorenz Nic Nacs",
+   "price": "1,99 €",
+   "old": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Funny-frisch Chipsfrisch Kartoffelchips",
+   "price": "1,19 €",
+   "old": "2,29 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Erasco Eintopf",
+   "price": "ab 1,77 €",
+   "old": "3,29 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Gutfleisch Hüftsteak",
+   "price": "2,49 €",
+   "old": "2,89 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "EDEKA Herzstücke Ballensalat Mix",
+   "price": "0,99 €",
+   "old": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Coca-Cola",
+   "price": "1,19 €",
+   "old": "1,69 €",
+   "size": "1 l = 0,95 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Delverde Farfalle",
+   "price": "0,88 €",
+   "old": "1,99 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Veltins Helles Pülleken (Kasten)",
+   "price": "14,99 €",
+   "old": "17,99 €",
+   "size": "1 l = 1,89 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/kiel/edeka"
+  },
+  {
+   "product": "Nordisch Delikatess Bratkasseler",
+   "price": "1,49 €",
+   "size": "100 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/bl/nordisch/kiel"
+  },
+  {
+   "product": "Gut & Günstig Zimtrollen",
+   "price": "1,49 €",
+   "size": "300 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "Gut & Günstig Schokokränze",
+   "price": "1,79 €",
+   "size": "200 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "Driscoll's Brombeeren",
+   "price": "2,99 €",
+   "size": "125 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "Gut & Günstig Baumkuchen (Vollmilch oder Zartbitter)",
+   "price": "3,69 €",
+   "size": "300 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "SanLucar Zitronen",
+   "price": "1,99 €",
+   "size": "400 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "EDEKA Küche Rotkohlgemüse",
+   "price": "1,99 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "Lambertz Gebäckmischung Compliments",
+   "price": "4,99 €",
+   "size": "2 x 250 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.marktguru.de/r/edeka"
+  },
+  {
+   "product": "Barilla Fusilli N°98",
+   "price": "0,69 €",
+   "old": "1,99 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Pink Lady Rote Tafeläpfel",
+   "price": "2,69 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Freixenet Alcohol Free",
+   "price": "ab 3,77 €",
+   "old": "3,88 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Kohlrabi",
+   "price": "0,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Hackfleisch gemischt",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Lindt Weihnachtsmann",
+   "price": "1,99 €",
+   "old": "3,69 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Storck Toffifee",
+   "price": "0,99 €",
+   "old": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Nutella Plant Based",
+   "price": "2,49 €",
+   "old": "3,99 €",
+   "size": "350 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "REWE Beste Wahl Orangen",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Emil Reimann Original Dresdner Stollen",
+   "price": "9,90 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Clementinen",
+   "price": "2,99 €",
+   "size": "1,5 kg",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "ja! Walnüsse",
+   "price": "2,29 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Haribo Fruchtgummi Minis",
+   "price": "1,79 €",
+   "size": "250 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Nestlé Yes Törtchen Caramel",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Farmer's Snack Spanische Mandeln",
+   "price": "3,79 €",
+   "size": "200 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Seeberger Edel-Nuss-Mix",
+   "price": "2,99 €",
+   "size": "150 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Niederegger Marzipankartoffeln",
+   "price": "3,99 €",
+   "size": "150 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Sodastream Drink Mix Rote Beeren",
+   "price": "3,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Hitzköpfchen Kinderpunsch Apfel-Birne-Banane",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Gerstacker Nürnberger Christkindles Markt-Glühwein",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Katlenburger Heißer Met",
+   "price": "3,49 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Bünting Tee Winterwärme",
+   "price": "2,99 €",
+   "size": "200 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Lauffener Winzerglühwein",
+   "price": "2,99 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Osborne Veterano",
+   "price": "9,99 €",
+   "size": "0,7 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Bünting Tee Grünpack",
+   "price": "7,49 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Almdudler Almwinter Fruchtglühwein",
+   "price": "2,99 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Tulip Slow Cooked Pulled Pork",
+   "price": "4,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Corte Parma Apéritiv'O",
+   "price": "9,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "REWE Regional Hähnchen-Geschnetzeltes",
+   "price": "4,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Regional Frisches Hähnchen-Innenbrustfilet",
+   "price": "3,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Bio Dinkel Doppelkeks",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Beste Wahl Bananen",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE to go Onigiri",
+   "price": "2,19 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Beste Wahl Weihnachtsmänner",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Beste Wahl Weihnachtsmann",
+   "price": "0,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Beste Wahl Buschbohnen",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Bio + vegan Kekse & Waffeln",
+   "price": "2,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Bio pflanzlich Soja-Tempeh",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Beste Wahl Vegane Schnitzel",
+   "price": "2,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "REWE Beste Wahl Wild-Preiselbeeren",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/angebote/rewe"
+  },
+  {
+   "product": "Räucherlachs",
+   "price": "5,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/raucherlachs-angebot-71330142/"
+  },
+  {
+   "product": "Goma Wakame",
+   "price": "2,29 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/goma-wakame-angebot-71330140/"
+  },
+  {
+   "product": "Garnelen Pesto Genovese",
+   "price": "3,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/garnelen-pesto-genovese-angebot-71330138/"
+  },
+  {
+   "product": "Rotbarschfilet",
+   "price": "3,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rotbarschfilet-angebot-71330133/"
+  },
+  {
+   "product": "merci Petits",
+   "price": "1,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/merci-petits-angebot-71759183/"
+  },
+  {
+   "product": "Brathering-Brötchen",
+   "price": "6,00 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/brathering-brotchen-angebot-71330132/"
+  },
+  {
+   "product": "Steaks vom Schwertfisch",
+   "price": "4,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/steaks-vom-schwertfisch-angebot-71330131/"
+  },
+  {
+   "product": "Beck's Bier",
+   "price": "10,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/beck-s-angebot-71758598/"
+  },
+  {
+   "product": "Jack Daniel's Tennessee Sour Mash Whiskey",
+   "price": "14,99 €",
+   "old": "19,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/jack-daniel-s-tennessee-sour-mash-whiskey-angebot-71760136/"
+  },
+  {
+   "product": "Schweppes",
+   "price": "1,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/schweppes-angebot-71758807/"
+  },
+  {
+   "product": "Sinalco Limonade",
+   "price": "7,99 €",
+   "old": "8,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/sinalco-limonade-angebot-71758810/"
+  },
+  {
+   "product": "Underberg",
+   "price": "7,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/underberg-angebot-71760126/"
+  },
+  {
+   "product": "Campari Bitter",
+   "price": "10,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/campari-bitter-angebot-71760127/"
+  },
+  {
+   "product": "duplo, duplo White oder kinder Riegel",
+   "price": "2,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/duplo-duplo-white-oder-kinder-riegel-angebot-71759177/"
+  },
+  {
+   "product": "Gänsekeule",
+   "price": "4,44 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/gansekeule-angebot-71759154/"
+  },
+  {
+   "product": "Faber Secco Vino Frizzante",
+   "price": "2,49 €",
+   "old": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/faber-secco-vino-frizzante-angebot-71759269/"
+  },
+  {
+   "product": "Hofgut Sahne-, Tafel-Meerrettich oder Gourmet Senf-Dill-Sauce",
+   "price": "1,11 €",
+   "old": "1,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/hofgut-sahne-tafel-meerrettich-oder-gourmet-senf-dill-sauce-angebot-71770122/"
+  },
+  {
+   "product": "Marktbäckerei Sauerteigbrot",
+   "price": "3,33 €",
+   "old": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/marktbackerei-sauerteigbrot-angebot-71758993/"
+  },
+  {
+   "product": "Lacroix Fond",
+   "price": "2,22 €",
+   "old": "3,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/produkte"
+  },
+  {
+   "product": "Maille Senf Dijon Original oder mittelscharf",
+   "price": "1,99 €",
+   "old": "2,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/maille-senf-dijon-original-angebot-71759059/"
+  },
+  {
+   "product": "Rehrücken frisch",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rehrucken-frisch-angebot-71759149/"
+  },
+  {
+   "product": "Gänsebrust-Filet, mit Haut",
+   "price": "4,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/gansebrust-filet-mit-haut-angebot-71759153/"
+  },
+  {
+   "product": "Starbucks Kaffeekapseln",
+   "price": "3,69 €",
+   "old": "4,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/starbucks-kaffee-kapseln-angebot-71759185/"
+  },
+  {
+   "product": "Schogetten",
+   "price": "0,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/schogetten-angebot-71759187/"
+  },
+  {
+   "product": "Appenzeller Extra",
+   "price": "2,49 €",
+   "old": "2,89 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/appenzeller-extra-angebot-71759216/"
+  },
+  {
+   "product": "Schneekloth Gelber Muskateller",
+   "price": "4,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/schneekloth-gelber-muskateller-angebot-71759218/"
+  },
+  {
+   "product": "Steckrüben",
+   "price": "0,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/steckruben-angebot-71759805/"
+  },
+  {
+   "product": "Speisekartoffeln Nordsee Küste",
+   "price": "2,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/speisekartoffeln-nordsee-kuste-angebot-71759808/"
+  },
+  {
+   "product": "Hengstenberg Knax oder Sticksi Gewürzgurken",
+   "price": "1,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/hengstenberg-knax-oder-sticksi-gewurzgurken-angebot-71759848/"
+  },
+  {
+   "product": "Dr. Oetker Rotwein Creme",
+   "price": "1,99 €",
+   "old": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/dr-oetker-rotwein-creme-angebot-71759970/"
+  },
+  {
+   "product": "Lindt Lindor Kugeln",
+   "price": "3,33 €",
+   "old": "4,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Havana Club 7 Años",
+   "price": "18,99 €",
+   "old": "26,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Monti Grey Grauburgunder",
+   "price": "6,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Hofgut Wildlachs",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Walnuss-Schinkenkeule",
+   "price": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Saltufo",
+   "price": "4,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Ital. Rohschinken „Rose delle Alpi“",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Ital. Salami mit Pistazien",
+   "price": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Ital. Parmesan Kochschinken",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.meinprospekt.de/altenholz/familano-de"
+  },
+  {
+   "product": "Milka Schokolade",
+   "price": "0,99 €",
+   "size": "85-100 g",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Rotkäppchen Sekt oder Fruchtsecco",
+   "price": "0,99 €",
+   "size": "200 ml",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Frischer Schweinenacken",
+   "price": "5,55 €",
+   "size": "1 kg",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Ranchersteak",
+   "price": "1,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Morbier Rivoire",
+   "price": "2,29 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Schneekloth Weißer Burgunder & Sauvignon blanc / Merlot & Cabernet Cortis",
+   "price": "3,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Cielo Primitivo",
+   "price": "4,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Oldesloer Kümmel",
+   "price": "6,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Havana Club",
+   "price": "20,00 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Holsteiner Katenschinken",
+   "price": "2,22 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "hella Mineralwasser",
+   "price": "5,49 €",
+   "old": "7,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Flensburger Bier oder Küstenlimo (20 x 0,33 l)",
+   "price": "11,99 €",
+   "size": "20 x 0,33 l",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/prospekte-angebote"
+  },
+  {
+   "product": "Melitta Kaffee",
+   "price": "5,49 €",
+   "size": "500 g",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/prospekte-angebote"
+  },
+  {
+   "product": "Frisches Schweinefilet lang",
+   "price": "0,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "popp Brot-Aufstrich oder Minis",
+   "price": "0,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Huizer Gouda jung",
+   "price": "0,59 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Beefsteakrouladen",
+   "price": "1,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "ROXY Spanien Clementinen",
+   "price": "2,79 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Schinkenkrustenbraten",
+   "price": "5,55 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Deutsches Rindfleisch",
+   "price": "1,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Hackfleisch gemischt",
+   "price": "4,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Lammlachs",
+   "price": "3,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Saftiges Hüftsteak",
+   "price": "2,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Rindergulasch",
+   "price": "1,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Zartes Kalbsschnitzel",
+   "price": "2,79 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Putenschnitzel",
+   "price": "10,00 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Schweinehackfleisch",
+   "price": "3,33 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Schinkenschnitzel",
+   "price": "4,19 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Rinderhackfleisch SB-verpackt",
+   "price": "5,79 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Rindfleischpfanne \"New Orleans\"",
+   "price": "1,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Minutensteaks",
+   "price": "4,19 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Jack Daniel's Honey oder Blackberry",
+   "price": "15,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Hofgut Kessel-Chips",
+   "price": "0,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/geschaefte/markant/angebote"
+  },
+  {
+   "product": "Marinierte Schweinemedaillons",
+   "price": "1,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Kikok Hähnchen",
+   "price": "9,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Zwiebelfleisch Kochschinken",
+   "price": "2,22 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Alpro Soja Joghurtalternative natur",
+   "price": "1,79 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Speisekartoffeln",
+   "price": "2,79 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Brasilien Wassermelonen",
+   "price": "2,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Iglo Gemüse-Ideen oder Rahm-Gemüse",
+   "price": "2,49 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Teekanne Naturkräuter- oder Früchtetee",
+   "price": "1,11 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Echt vom Feld Kartoffelpüree",
+   "price": "0,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Biogreno Pasta",
+   "price": "1,29 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "KoRo Protein Bar Deluxe",
+   "price": "1,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Hofgut Marzipan Domino-Steine",
+   "price": "1,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Schneeklöth Dornfelder",
+   "price": "1,69 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "Krombacher Pils",
+   "price": "0,69 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  },
+  {
+   "product": "28 Black Energy Drink",
+   "price": "0,89 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2026-12-05",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3932604"
+  }
+ ]
+}
