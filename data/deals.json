@@ -1,6 +1,6 @@
 {
- "updated": 1796386483269,
- "catalogDay": "2026-12-05",
+ "updated": 1796581158614,
+ "catalogDay": "2026-12-06",
  "sig": "",
  "items": [
   {
@@ -47,6 +47,123 @@
    "cat": "Katalog",
    "until": "2026-12-12",
    "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/dr-oetker-rotwein-creme-angebot-71759970/"
+  },
+  {
+   "product": "Wintertraum Mini-Gewürzspekulatius XXL",
+   "price": "1,69 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "Choceur Nussbeißer",
+   "price": "0,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de",
+   "old": "1,19 €"
+  },
+  {
+   "product": "Avocado",
+   "price": "0,88 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "All Seasons Himbeeren XXL (TK)",
+   "price": "7,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "Trader Joe's Pistazien XXL",
+   "price": "5,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "Milsani Haltbare Schlagsahne XXL",
+   "price": "1,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "Rinderhackfleisch XXL",
+   "price": "6,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de",
+   "old": "8,79 €"
+  },
+  {
+   "product": "Milsani Gouda XXL",
+   "price": "2,79 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "Herta Finesse",
+   "price": "1,19 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de",
+   "old": "2,59 €"
+  },
+  {
+   "product": "Nestlé Joghurt",
+   "price": "3,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/lidl"
+  },
+  {
+   "product": "Bissinger & Co Champagner Rosé brut",
+   "price": "21,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/lidl"
+  },
+  {
+   "product": "Bellarom Kaffee Kräftig",
+   "price": "2,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/lidl",
+   "old": "4,49 €"
+  },
+  {
+   "product": "Sansibar Deluxe Grissini",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/lidl"
+  },
+  {
+   "product": "Desperados Bierfass mit Zapfhahn",
+   "price": "15,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/lidl",
+   "old": "19,99 €"
   }
  ]
 }
