@@ -1,6 +1,6 @@
 {
- "updated": 1796581158614,
- "catalogDay": "2026-12-06",
+ "updated": 1796652981190,
+ "catalogDay": "2026-12-07",
  "sig": "",
  "items": [
   {
@@ -164,6 +164,280 @@
    "until": "2026-12-12",
    "url": "https://www.meinprospekt.de/kiel/lidl",
    "old": "19,99 €"
+  },
+  {
+   "product": "Monster Energydrink (versch. Sorten)",
+   "price": "7,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/",
+   "size": "10er-Pack"
+  },
+  {
+   "product": "Coca-Cola",
+   "price": "3,49 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/",
+   "size": "6er-Pack"
+  },
+  {
+   "product": "Volvic Juicy Orange-Mango oder Multivitamin",
+   "price": "1,29 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/",
+   "size": "1 l"
+  },
+  {
+   "product": "Pfanner Eistee",
+   "price": "0,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Leitz Weißburgunder Pfalz QbA",
+   "price": "3,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Epulum Rioja DOCa Gran Reserva",
+   "price": "6,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Martini Bianco",
+   "price": "6,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Bombay Sapphire Gin",
+   "price": "12,99 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Deluxe Feine Käseplatte",
+   "price": "6,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-ab-07-12-2026-hier-die-neuen-angebote-entdecken/",
+   "size": "300 g"
+  },
+  {
+   "product": "L'Atelier de Châteaubourg Käseauswahl",
+   "price": "9,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-ab-07-12-2026-hier-die-neuen-angebote-entdecken/",
+   "size": "370 g"
+  },
+  {
+   "product": "Deluxe Büffelburrata",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-ab-07-12-2026-hier-die-neuen-angebote-entdecken/",
+   "size": "125 g"
+  },
+  {
+   "product": "Milbona Ofen Raclette",
+   "price": "4,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-ab-07-12-2026-hier-die-neuen-angebote-entdecken/",
+   "size": "280 g"
+  },
+  {
+   "product": "Wolfram Berge Tessiner Senfsauce (Lidl Plus)",
+   "price": "2,29 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-ab-07-12-2026-hier-die-neuen-angebote-entdecken/",
+   "size": "60 ml"
+  },
+  {
+   "product": "REWE Feine Welt Antipasti",
+   "price": "4,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-antipasti-angebot-72185922/",
+   "size": "180 g"
+  },
+  {
+   "product": "REWE Feine Welt Macarons",
+   "price": "2,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-macarons-angebot-72185923/",
+   "size": "72 g"
+  },
+  {
+   "product": "REWE Feine Welt Fruchtaufstrich",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-fruchtaufstrich-angebot-72185928/",
+   "size": "250 g"
+  },
+  {
+   "product": "REWE Feine Welt Isländischer Räucherlachs",
+   "price": "3,19 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-islandischer-raucherlachs-angebot-72185606/"
+  },
+  {
+   "product": "REWE Feine Welt Heide-Forellen Kaviar",
+   "price": "5,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-heide-forellen-kaviar-angebot-72185607/"
+  },
+  {
+   "product": "REWE Feine Welt Rosmarin Chips",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-rosmarin-chips-angebot-72185608/"
+  },
+  {
+   "product": "REWE Feine Welt Würzige Ziege (Käse)",
+   "price": "3,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-wurzige-ziege-angebot-72185609/"
+  },
+  {
+   "product": "REWE Feine Welt Sorpresa con Tartufo",
+   "price": "2,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-sorpresa-con-tartufo-angebot-72185613/"
+  },
+  {
+   "product": "REWE Feine Welt Parmesan Dressing",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-parmesan-dressing-angebot-72185614/"
+  },
+  {
+   "product": "REWE Feine Welt Italiens Backkunst",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-italiens-backkunst-angebot-72185615/"
+  },
+  {
+   "product": "REWE Feine Welt Mortadella",
+   "price": "2,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-mortadella-angebot-72185930/"
+  },
+  {
+   "product": "REWE Feine Welt Pistazien Creme",
+   "price": "3,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-pistazien-creme-angebot-72185924/"
+  },
+  {
+   "product": "EDEKA Herzstücke Weidebutter",
+   "price": "1,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-weidebutter-angebot-71632289/",
+   "size": "250 g"
+  },
+  {
+   "product": "EDEKA Herzstücke Brötchen",
+   "price": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-brotchen-angebot-71632911/",
+   "size": "480 g"
+  },
+  {
+   "product": "EDEKA Herzstücke Steinofenbrötchen",
+   "price": "1,29 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-steinofenbrotchen-angebot-71632914/",
+   "size": "560 g"
+  },
+  {
+   "product": "EDEKA Herzstücke Lieblingssaft",
+   "price": "2,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-lieblingssaft-angebot-71632927/",
+   "size": "1 l"
+  },
+  {
+   "product": "EDEKA Herzstücke Gouda",
+   "price": "1,89 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-gouda-angebot-71633184/",
+   "size": "250 g"
+  },
+  {
+   "product": "EDEKA Herzstücke Käsescheiben",
+   "price": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-kasescheiben-angebot-71633201/",
+   "size": "175 g"
+  },
+  {
+   "product": "EDEKA Herzstücke Ziegenkäse",
+   "price": "2,59 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ziegenkase-angebot-71633399/",
+   "size": "150 g"
   }
  ]
 }
