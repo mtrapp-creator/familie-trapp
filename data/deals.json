@@ -1,6 +1,6 @@
 {
- "updated": 1796652981190,
- "catalogDay": "2026-12-07",
+ "updated": 1796710765051,
+ "catalogDay": "2026-12-08",
  "sig": "",
  "items": [
   {
@@ -438,6 +438,338 @@
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ziegenkase-angebot-71633399/",
    "size": "150 g"
+  },
+  {
+   "product": "Honeypomelo (China)",
+   "price": "2,22 €",
+   "size": "je Stück",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Avocado Hass",
+   "price": "1,19 €",
+   "size": "je Stück",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Bunte Tafelbirnen",
+   "price": "2,79 €",
+   "size": "1 kg",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Bio Ingwer",
+   "price": "0,49 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Blattclementinen (Spanien)",
+   "price": "2,22 €",
+   "size": "750 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Nocellara Oliven mit Stein (Sizilien)",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Tiroler Bergkäse",
+   "price": "2,99 €",
+   "size": "180 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Faber Sekt oder Light Live alkoholfrei",
+   "price": "2,79 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Blanchet Blanc de Blanc Vin de France",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Wilthener Gebirgskräuter",
+   "price": "5,49 €",
+   "size": "0,7 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Flor de Caña Rum Oro Reserva",
+   "price": "8,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Tamnavulin Speyside Sherry Whisky",
+   "price": "19,99 €",
+   "size": "0,7 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Mionetto Prosecco trocken",
+   "price": "5,99 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Krombacher Pils",
+   "price": "0,79 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/krombacher-angebot-72235404/"
+  },
+  {
+   "product": "Lindt Lindor Kugeln",
+   "price": "3,33 €",
+   "old": "4,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/monti-grey-grauburgunder-angebot-71759753/"
+  },
+  {
+   "product": "Geldermann Sekt",
+   "price": "7,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/geldermann-sekt-angebot-71770164/"
+  },
+  {
+   "product": "Jack Daniel's Gentleman Jack Tennessee Whiskey",
+   "price": "19,99 €",
+   "old": "29,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/jack-daniel-s-gentleman-jack-angebot-71759933/"
+  },
+  {
+   "product": "Hofgut Wildlachs",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/hofgut-wildlachs-angebot-71770120/"
+  },
+  {
+   "product": "Markeruper Ente",
+   "price": "14,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/markeruper-ente-angebot-72235193/"
+  },
+  {
+   "product": "Hofgut Eierlikör",
+   "price": "6,99 €",
+   "old": "7,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/pircher-williams-angebot-71759900/"
+  },
+  {
+   "product": "Crémant de Loire Jean de Villaret",
+   "price": "7,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/cremant-de-loire-jean-de-villaret-angebot-71770171/"
+  },
+  {
+   "product": "Fürst Bismarck Mineralwasser Classic",
+   "price": "4,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/furst-bismarck-mineralwasser-classic-angebot-72235362/"
+  },
+  {
+   "product": "Krombacher Spezi",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/krombacher-spezi-angebot-72235365/"
+  },
+  {
+   "product": "Rinderbäckchen",
+   "price": "2,22 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rinderbackchen-angebot-72235189/"
+  },
+  {
+   "product": "Chivas Regal Blended Scotch Whisky",
+   "price": "19,99 €",
+   "old": "29,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/chivas-regal-blended-scotch-whisky-angebot-71760084/"
+  },
+  {
+   "product": "Hennessy Very Special Cognac",
+   "price": "29,99 €",
+   "old": "37,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/hennessy-very-special-cognac-angebot-71770199/"
+  },
+  {
+   "product": "Kasseler-Kotelett",
+   "price": "6,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/kasseler-kotelett-angebot-72235192/"
+  },
+  {
+   "product": "Prim's französische Pute",
+   "price": "5,55 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/prim-s-franzosische-pute-angebot-72235349/"
+  },
+  {
+   "product": "Baileys Mini Delights",
+   "price": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/baileys-mini-delights-angebot-71759971/"
+  },
+  {
+   "product": "Esterer Steirisches Kürbiskernöl oder Sole e Sapore Balsamico Bianco",
+   "price": "5,99 €",
+   "old": "7,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/olmuhle-osterer-steirisches-kurbiskernol-angebot-71759065/"
+  },
+  {
+   "product": "Mount Hagen Bio-Peru Kaffee",
+   "price": "5,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/mount-hagen-bio-peru-kaffee-angebot-71760064/"
+  },
+  {
+   "product": "Toki Suntory Whisky",
+   "price": "24,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/toki-suntory-whisky-angebot-71760080/"
+  },
+  {
+   "product": "Pommery Champagne Brut Royal",
+   "price": "36,99 €",
+   "old": "47,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/pommery-champagne-brut-royal-angebot-71770167/"
+  },
+  {
+   "product": "Lotus Biscoff Gebäckrolle",
+   "price": "1,29 €",
+   "old": "1,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/lotus-biscoff-gebackrolle-angebot-72235308/"
+  },
+  {
+   "product": "Heine's Ragout fin",
+   "price": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/heine-s-ragout-fin-angebot-72235352/"
+  },
+  {
+   "product": "Three Sixty Vodka Black 42",
+   "price": "12,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/three-sixty-vodka-black-42-angebot-72235576/"
+  },
+  {
+   "product": "müller Milchreis",
+   "price": "0,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/muller-milchreis-angebot-72235548/"
+  },
+  {
+   "product": "Block House Carpaccio vom Rind",
+   "price": "5,49 €",
+   "old": "6,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/costa-pacific-prawns-mediterrane-krauter-angebot-71759788/"
+  },
+  {
+   "product": "Pircher Südtiroler Edelbrand",
+   "price": "14,99 €",
+   "old": "19,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/papidoux-calvados-fine-angebot-71759899/"
   }
  ]
 }
