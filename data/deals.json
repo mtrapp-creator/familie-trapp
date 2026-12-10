@@ -1,6 +1,6 @@
 {
- "updated": 1796796814257,
- "catalogDay": "2026-12-09",
+ "updated": 1796883459918,
+ "catalogDay": "2026-12-10",
  "sig": "",
  "items": [
   {
@@ -992,6 +992,622 @@
    "cat": "Katalog",
    "until": "2026-12-12",
    "url": "https://www.kaufda.de/Laboe"
+  },
+  {
+   "product": "Milbona Sandwich Scheiben",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,69 €"
+  },
+  {
+   "product": "Milbona Fettarmer Kefir",
+   "price": "0,79 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "0,89 €"
+  },
+  {
+   "product": "Dulano Delikatess Kochschinken",
+   "price": "2,65 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,79 €"
+  },
+  {
+   "product": "Bellarom Premium Röstkaffee Gold/Entkoffeiniert/Mild & Fein",
+   "price": "4,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "5,49 €"
+  },
+  {
+   "product": "Bellarom Caffè Crema Gustoso",
+   "price": "8,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "9,99 €"
+  },
+  {
+   "product": "Belbake Mandeln",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,99 €"
+  },
+  {
+   "product": "Dulano Delikatess Schinkenwürfel",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,29 €"
+  },
+  {
+   "product": "Belbake Sahnesteif",
+   "price": "0,35 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "0,39 €"
+  },
+  {
+   "product": "Snack Day Tortilla Chips",
+   "price": "1,19 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "1,49 €"
+  },
+  {
+   "product": "Alesto Cashewkerne",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,89 €"
+  },
+  {
+   "product": "Dulano Rohwurst",
+   "price": "1,59 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "1,69 €"
+  },
+  {
+   "product": "Grillmeister Mini Rostbratwurst",
+   "price": "2,79 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,99 €"
+  },
+  {
+   "product": "Sondey Maiswaffeln",
+   "price": "1,69 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "1,99 €"
+  },
+  {
+   "product": "Nautica Stremel-Lachs",
+   "price": "3,29 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "3,49 €"
+  },
+  {
+   "product": "Baden Spätburgunder",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,69 €"
+  },
+  {
+   "product": "Nordisch Delikatess Lachsrauchfleisch",
+   "price": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "2,69 €"
+  },
+  {
+   "product": "Gut & Günstig Schweinegulasch",
+   "price": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "3,79 €"
+  },
+  {
+   "product": "Frisches Hähnchenbrustfilet",
+   "price": "0,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "1,49 €"
+  },
+  {
+   "product": "EDEKA Bio Zitronen",
+   "price": "1,11 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "1,49 €"
+  },
+  {
+   "product": "Gutfleisch Tafelspitz",
+   "price": "1,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "2,09 €"
+  },
+  {
+   "product": "EDEKA Herzstücke Babyspinat",
+   "price": "1,00 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Gut & Günstig Kotelett vom Schwein",
+   "price": "3,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "4,29 €"
+  },
+  {
+   "product": "EDEKA Regional Rosenkohl",
+   "price": "1,19 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "1,79 €"
+  },
+  {
+   "product": "Driscoll's Himbeeren",
+   "price": "ab 1,50 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "2,79 €"
+  },
+  {
+   "product": "Nordisch Grünkohlplatte",
+   "price": "10,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "13,99 €"
+  },
+  {
+   "product": "EDEKA Orangen",
+   "price": "2,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "4,39 €"
+  },
+  {
+   "product": "Gutfleisch Entrecôte-Steak",
+   "price": "ab 2,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "3,89 €"
+  },
+  {
+   "product": "Nestlé Mini Riegel",
+   "price": "ab 1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "3,79 €"
+  },
+  {
+   "product": "Oldesloer Weizenkorn",
+   "price": "5,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "6,99 €"
+  },
+  {
+   "product": "Coppenrath & Wiese Festtagstorte",
+   "price": "8,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "Gutfleisch Schnitzelbraten",
+   "price": "5,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107"
+  },
+  {
+   "product": "ja! Spaghetti",
+   "price": "0,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101",
+   "old": "0,69 €"
+  },
+  {
+   "product": "Fromager d'Affinois Natur",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Bauer Cheestrings Original",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Metten Rindfleischsalami",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "REWE Beste Wahl Baumkuchen",
+   "price": "3,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Casa Modena Rosmarinschinken",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Bärenmarke Frische Milch",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Deli Reform Das Original",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Mars Celebrations oder Snickers Minis",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101",
+   "old": "3,99 €"
+  },
+  {
+   "product": "Granini Fresh Saft",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Tante Fanny Flammkuchenteig",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Pfanni Kartoffel Püree das Lockere",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "REWE Bio Eisbergsalat",
+   "price": "1,69 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Nestlé Nesquik",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Haribo Crazy Crunchies",
+   "price": "0,66 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101",
+   "old": "1,19 €"
+  },
+  {
+   "product": "Rügenwalder Vegane Mühlen Schnitzel",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Rügenwalder Schinken Spicker",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Nestlé Choco Crossies",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Lacroix Rinder Fond",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Lorenz Naturals",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Magnum La Pistache",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Gustavo Gusto Pizza Amore Napoli Salame",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Abraham Landschinken",
+   "price": "1,39 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "De Beukelaer Prinzenrolle",
+   "price": "1,69 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Wagner Rustipani",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Bergader Bonifaz",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
+  {
+   "product": "Arla Buko Natur",
+   "price": "0,88 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101",
+   "old": "1,99 €"
+  },
+  {
+   "product": "Pahmeyer Mini Reibekuchen oder Süßkartoffelrösti",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "REWE Beste Wahl Romana Salatherzen",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Rosenkohl",
+   "price": "0,85 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Oro di Parma Tomatenmark",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Hohes C Ingwer Shots Klassik",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Möhrenstifte",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Rote Spitzpaprika",
+   "price": "1,69 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Pakchoi",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Kühne Gewürzgurken",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "REWE Beste Wahl Eisbergsalat mit Kräutern",
+   "price": "1,19 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "REWE Beste Wahl Speisekartoffeln",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "ja! Cherry Romatomaten",
+   "price": "1,19 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "REWE Feine Welt Mini Cherry Tomaten",
+   "price": "2,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Gemuese"
+  },
+  {
+   "product": "Coppenrath & Wiese Bunte Sahne Platte",
+   "price": "7,77 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Iglo Fischstäbchen/Filegro XXL",
+   "price": "4,44 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
   }
  ]
 }
