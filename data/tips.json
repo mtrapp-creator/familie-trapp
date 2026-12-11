@@ -1,6 +1,6 @@
 {
  "home": {
-  "updated": 1795887300000,
+  "updated": 1796928120883,
   "region": "24217 Schönberg + 50 km",
   "items": [
    {
@@ -22,22 +22,13 @@
     "url": "https://kiel-sailing-city.de/en/events/unsere-highlights/stadtwerke-ice-festival"
    },
    {
-    "title": "Eisfestival: Kinder-Zeit",
-    "date": "2026-12-09",
-    "time": "15:00",
-    "place": "Kiel, Germaniahafen",
+    "title": "Plöner Wintermärchen",
+    "date": "2026-12-12",
+    "to": "2026-12-13",
+    "place": "Plön, Alte Schlossgärtnerei",
     "cat": "familie",
-    "desc": "Spezielles Zeitfenster für Kinder bis 12 Jahre (15–17 Uhr).",
-    "url": "https://kiel-sailing-city.de/en/events/unsere-highlights/stadtwerke-ice-festival"
-   },
-   {
-    "title": "Weihnachtsmarkt Schönkirchen",
-    "date": "2026-12-05",
-    "to": "2026-12-06",
-    "place": "Schönkirchen, am Dorfteich",
-    "cat": "markt",
-    "desc": "Dorf-Adventsmarkt mit Anleuchten der Häuser am Samstag. Termin laut Veranstaltungsportal, bitte prüfen.",
-    "url": "https://www.festivalsindeutschland.de/festival/weihnachtsmarkt-schoenkirchen"
+    "desc": "Kinderfreundliches Adventsfest mit Märchenlandschaft und kleinem Weihnachtsmarkt.",
+    "url": "https://www.festivalsindeutschland.de/festival/ploener-wintermaerchen"
    },
    {
     "title": "Home for Christmas – Weihnachtskonzert",
@@ -49,18 +40,36 @@
     "url": "https://www.mvp.de/schleswig-holstein/veranstaltungen/home-for-christmas-weihnachtskonzert-marienkirche-schoenkirchen-schoenkirchen/"
    },
    {
-    "title": "Plöner Wintermärchen",
-    "date": "2026-12-12",
-    "to": "2026-12-13",
-    "place": "Plön, Alte Schlossgärtnerei",
-    "cat": "familie",
-    "desc": "Kinderfreundliches Adventsfest mit Märchenlandschaft und kleinem Weihnachtsmarkt.",
-    "url": "https://www.festivalsindeutschland.de/festival/ploener-wintermaerchen"
+    "title": "Weihnachtsmarkt mit Eisbahn Neumünster",
+    "date": "2026-11-19",
+    "to": "2026-12-23",
+    "place": "Neumünster, Großflecken",
+    "cat": "markt",
+    "desc": "Weihnachtsmarkt auf dem Großflecken mit Eisbahn – Bummeln und Schlittschuhlaufen in einem.",
+    "url": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/weihnachtsmarkt-mit-eisvergnuegen-in-neumuenster/"
+   },
+   {
+    "title": "Eckernförder Weihnachtsmarkt",
+    "date": "2026-11-23",
+    "to": "2026-12-30",
+    "place": "Eckernförde, rund um St. Nicolai",
+    "cat": "markt",
+    "desc": "Stimmungsvoller Markt an der historischen Kirche, täglich ab 12 Uhr; 24.–26.12. geschlossen.",
+    "url": "https://www.merian.de/deutschland/schleswig-holstein/schoenste-weihnachtsmaerkte"
+   },
+   {
+    "title": "„Eine Weihnachtsgeschichte“ nach Dickens",
+    "date": "2026-12-11",
+    "to": "2026-12-27",
+    "place": "Kiel, Theater Die Komödianten",
+    "cat": "kultur",
+    "desc": "Dickens-Klassiker für die ganze Familie; Spieltermine und Uhrzeiten bitte prüfen.",
+    "url": "https://www.mvp.de/kiel/veranstaltungen/die-28-liliencron-dozentur-mit-tom-schulz-kiel/"
    },
    {
     "title": "Bowling bei Regenwetter",
-    "date": "2026-11-28",
-    "to": "2026-12-21",
+    "date": "2026-12-10",
+    "to": "2026-12-24",
     "place": "Fun Fabrik Bowling, Kaistraße, Kiel",
     "cat": "sport",
     "desc": "Auch Rick's Cafe Bowling (Eckernförder Straße) und Kegelbahnen rund um Kiel – Übersicht im Link.",

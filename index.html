@@ -229,6 +229,7 @@ nav button.on svg{color:var(--piet)}
 .count .big{font-size:46px;font-weight:900;line-height:1;color:var(--sun);font-variant-numeric:tabular-nums}
 .count strong{font-size:19px}
 .spot{padding:14px 16px}
+.cam{display:block;margin:10px 0 4px;border-radius:14px;overflow:hidden;background:#0b1a3a;position:relative}.cam img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.cam span{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;font-weight:800;padding:3px 8px;border-radius:999px}
 .sh{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.sh strong{font-size:18px;font-weight:900;margin-right:auto}
 .lk{font-size:13px;font-weight:800;color:var(--ink);text-decoration:none;border:2px solid var(--line);border-radius:999px;padding:0 10px;min-height:32px;display:inline-flex;align-items:center}
 .lk:hover{border-color:var(--piet)}
@@ -526,7 +527,7 @@ async function delEv(){try{await db.doc('events/'+cal.form.id).delete();cal.form
 let info=null;
 try{info=JSON.parse(localStorage.getItem('fam.wx')||'null')}catch(e){}
 const SPOTS=[
- {id:'geilo',name:'Geilo Skisenter',type:'snow',home:true,match:['geilo','norwegen'],lat:60.534,lon:8.206,links:[{t:'yr.no',u:'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-332942/Norge/Buskerud/Hol/Geilo%20Skisenter'}]},
+ {id:'geilo',name:'Geilo Skisenter',type:'snow',home:true,match:['geilo','norwegen'],lat:60.534,lon:8.206,cam:{u:'https://nettkamera.cid.no/geilotoppenvestlia/current.jpg',t:'Webcam Geilotoppen · Vestlia'},links:[{t:'yr.no',u:'https://www.yr.no/nb/v%C3%A6rvarsel/daglig-tabell/1-332942/Norge/Buskerud/Hol/Geilo%20Skisenter'}]},
  {id:'heidkate',name:'Heidkate',type:'wind',home:true,match:['heidkate'],lat:54.44,lon:10.32,links:[{t:'Windfinder',u:'https://de.windfinder.com/forecast/heidkate'},{t:'yr.no',u:'https://www.yr.no/en/forecast/daily-table/54.44,10.32'}]},
  {id:'hvidesande',name:'Hvide Sande',type:'wind',home:false,match:['hvide sande','hvide','ringkøbing'],lat:56.0,lon:8.13,links:[{t:'Windfinder',u:'https://de.windfinder.com/forecast/hvide_sande'},{t:'yr.no',u:'https://www.yr.no/en/forecast/daily-table/2-2619537/Denmark/Central%20Jutland/Ringk%C3%B8bing-Skjern/Hvide%20Sande'}]}];
 const WMO=c=>c<=1?['sun','Heiter']:c===2?['partly','Teilweise bewölkt']:c===3?['cloud','Bewölkt']:(c===45||c===48)?['fog','Nebel']:(c>=51&&c<=57)?['rain','Nieselregen']:(c>=61&&c<=67)?['rain','Regen']:((c>=71&&c<=77)||c===85||c===86)?['snow','Schnee']:(c>=80&&c<=82)?['rain','Schauer']:c>=95?['rain','Gewitter']:['cloud','Bewölkt'];
@@ -554,12 +555,15 @@ function spotCard(s){const wind=s.type==='wind';
   const links=(Array.isArray(s.links)?s.links:[]).filter(l=>l&&typeof l.u==='string'&&/^https:\/\//.test(l.u)).map(l=>h('a',{class:'lk',href:l.u,target:'_blank',rel:'noopener',text:String(l.t||'Link')}));
   const days=(Array.isArray(s.days)?s.days:[]).filter(d=>d&&String(d.d)>=TODAY).slice(0,5);
   const head=h('div',{class:'sh'},h('strong',{text:String(s.name||'')}),links);
-  if(!days.length)return h('div',{class:'card spot'},head,h('p',{class:'hint',text:'Vorhersage wird bald aktualisiert.'}));
+  const c=(SPOTS.find(x=>x.id===s.id)||{}).cam,cam=c&&/^https:\/\//.test(c.u)?h('a',{class:'cam',href:c.u,target:'_blank',rel:'noopener'},h('img',{src:camSrc(c.u),alt:c.t,loading:'lazy',referrerpolicy:'no-referrer','data-cam':c.u,onerror:e=>{e.target.closest('.cam').style.display='none'}}),h('span',{text:'📷 '+c.t})):null;
+  if(!days.length)return h('div',{class:'card spot'},head,cam,h('p',{class:'hint',text:'Vorhersage wird bald aktualisiert.'}));
   const t=days[0],n=v=>Number(v)||0;
   const hero=wind?h('div',{class:'hero'},h('span',{class:'num',text:kn(t.ms)}),h('span',{class:'u',text:'kn'}),ico(t.icon),h('span',{class:'tx',text:String(t.txt||'')+' · '+n(t.max)+'°'}),kn(t.ms)>=15?h('span',{class:'tag',text:'Surfwind!'}):null)
     :h('div',{class:'hero'},ico(t.icon),h('span',{class:'num',text:n(t.max)+'°'}),h('span',{class:'tx',text:String(t.txt||'')+' · '+n(t.min)+'°'+(n(t.mm)?' · '+n(t.mm)+' mm':'')}));
   const strip=h('div',{class:'strip'},days.slice(1).map(d=>h('div',{class:'dd'+(wind&&kn(d.ms)>=15?' good':''),title:String(d.txt||'')},h('span',{class:'dn',text:wdS(d.d)}),ico(d.icon),h('span',{text:wind?kn(d.ms)+' kn':n(d.max)+'° / '+n(d.min)+'°'}))));
-  return h('div',{class:'card spot'},head,hero,strip)}
+  return h('div',{class:'card spot'},head,cam,hero,strip)}
+const camSrc=u=>u+(u.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/3e5);
+function refreshCams(){for(const i of document.querySelectorAll('img[data-cam]')){const n=camSrc(i.dataset.cam);if(i.src!==n){i.closest('.cam').style.display='';i.src=n}}}
 function renderInfo(){const box=$('#info');if(!box)return;const spots=info&&Array.isArray(info.spots)?info.spots.filter(x=>x&&typeof x==='object'):[];
   const out=[];let show=spots.filter(x=>x.home);
   const trip=events.filter(e=>e.kind==='urlaub'&&(e.to||e.from)>=TODAY&&daysUntil(e.from)<=21).sort(byStart)[0];
@@ -798,8 +802,8 @@ function arrived(key,snap){{got.add(key);if(got.size>=4&&!got.has('ok')){got.add
 function lost(e){if(e&&e.code==='revoked')note('Der Zugriff auf die Familien-App wurde beendet.');else note('Die Verbindung ist unterbrochen. Bitte Seite später neu öffnen.')}
 (async()=>{
   renderAll();setTab(st.tab);
-  loadWeather();loadData();setInterval(()=>{loadWeather();loadData()},30*60e3);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden){loadData();if(!info||Date.now()-(+info.updated||0)>20*60e3)loadWeather()}});
+  loadWeather();loadData();setInterval(()=>{loadWeather();loadData()},30*60e3);setInterval(()=>{if(!document.hidden)refreshCams()},5*60e3);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){refreshCams();loadData();if(!info||Date.now()-(+info.updated||0)>20*60e3)loadWeather()}});
   if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
   timer=setTimeout(()=>note('Die Daten sind gerade nicht erreichbar. Bitte Internetverbindung prüfen.'),10000);
   [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
