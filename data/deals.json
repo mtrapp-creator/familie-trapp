@@ -1,6 +1,6 @@
 {
- "updated": 1796883459918,
- "catalogDay": "2026-12-10",
+ "updated": 1796969782375,
+ "catalogDay": "2026-12-11",
  "sig": "",
  "items": [
   {
@@ -1608,6 +1608,25 @@
    "cat": "Katalog",
    "until": "2026-12-12",
    "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Lätta Margarine Original",
+   "price": "1,19 €",
+   "old": "2,29 €",
+   "size": "450 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.discounto.de/Prospekte/aldi-2026-12-07_2026-12-12_51314/"
+  },
+  {
+   "product": "müller Joghurt mit der Ecke",
+   "price": "0,35 €",
+   "old": "0,89 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-12",
+   "url": "https://www.discounto.de/Prospekte/aldi-2026-12-07_2026-12-12_51314/"
   }
  ]
 }
