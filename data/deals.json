@@ -1,8 +1,189 @@
 {
- "updated": 1796969782375,
+ "updated": 1796998347732,
  "catalogDay": "2026-12-11",
- "sig": "",
+ "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
+  {
+   "product": "Leitz Weißburgunder Pfalz QbA",
+   "price": "3,99 €",
+   "store": "aldi",
+   "cat": "Wein",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Epulum Rioja DOCa Gran Reserva",
+   "price": "6,99 €",
+   "store": "aldi",
+   "cat": "Wein",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-07-12-2026-gemuetliche-wintermode-und-geschenkideen-zum-schnaeppchenpreis/"
+  },
+  {
+   "product": "Baden Spätburgunder",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Wein",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "2,69 €"
+  },
+  {
+   "product": "Faber Sekt oder Light Live alkoholfrei",
+   "price": "2,79 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Sekt",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Geldermann Sekt",
+   "price": "7,99 €",
+   "store": "famila",
+   "cat": "Sekt",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/geldermann-sekt-angebot-71770164/"
+  },
+  {
+   "product": "EDEKA Herzstücke Weidebutter",
+   "price": "1,79 €",
+   "store": "edeka",
+   "cat": "Butter",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-weidebutter-angebot-71632289/",
+   "size": "250 g"
+  },
+  {
+   "product": "Milsani Gouda XXL",
+   "price": "2,79 €",
+   "store": "aldi",
+   "cat": "Käse",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de"
+  },
+  {
+   "product": "Tiroler Bergkäse",
+   "price": "2,99 €",
+   "size": "180 g",
+   "store": "rewe",
+   "cat": "Käse",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-07-12-2026-edler-genuss-zum-kleinen-preis/"
+  },
+  {
+   "product": "Leerdammer",
+   "price": "0,99 €",
+   "size": "100 g",
+   "store": "edeka",
+   "cat": "Käse",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-07-12-2026-jetzt-highlights-der-woche-entdecken/"
+  },
+  {
+   "product": "Rinderhackfleisch XXL",
+   "price": "6,99 €",
+   "store": "aldi",
+   "cat": "Fleisch",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de",
+   "old": "8,79 €"
+  },
+  {
+   "product": "Frisches Hähnchenbrustfilet",
+   "price": "0,99 €",
+   "store": "edeka",
+   "cat": "Fleisch",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "1,49 €"
+  },
+  {
+   "product": "Gut & Günstig Schweinegulasch",
+   "price": "2,99 €",
+   "store": "edeka",
+   "cat": "Fleisch",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/EDEKA/p-r107",
+   "old": "3,79 €"
+  },
+  {
+   "product": "REWE Feine Welt Isländischer Räucherlachs",
+   "price": "3,19 €",
+   "store": "rewe",
+   "cat": "Lachs",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-islandischer-raucherlachs-angebot-72185606/"
+  },
+  {
+   "product": "Hofgut Wildlachs",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Lachs",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/hofgut-wildlachs-angebot-71770120/"
+  },
+  {
+   "product": "Nautica Stremel-Lachs",
+   "price": "3,29 €",
+   "store": "lidl",
+   "cat": "Lachs",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "3,49 €"
+  },
+  {
+   "product": "Krombacher Pils",
+   "price": "0,79 €",
+   "store": "famila",
+   "cat": "Bier",
+   "until": "2026-12-12",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/krombacher-angebot-72235404/"
+  },
+  {
+   "product": "Warsteiner Premium Pilsener oder Biermischgetränke",
+   "price": "0,79 €",
+   "size": "Dose",
+   "store": "edeka",
+   "cat": "Bier",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-07-12-2026-jetzt-highlights-der-woche-entdecken/"
+  },
+  {
+   "product": "Spaten Münchner Hell",
+   "price": "13,99 €",
+   "size": "Kiste",
+   "store": "edeka",
+   "cat": "Bier",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-07-12-2026-jetzt-highlights-der-woche-entdecken/"
+  },
+  {
+   "product": "Bellarom Caffè Crema Gustoso",
+   "price": "8,99 €",
+   "store": "lidl",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/Lidl/p-r74",
+   "old": "9,99 €"
+  },
+  {
+   "product": "Rinderhackfleisch XXL",
+   "price": "6,99 €",
+   "store": "aldi",
+   "cat": "Hackfleisch",
+   "until": "2026-12-12",
+   "url": "https://www.meinprospekt.de/kiel/aldinord-de",
+   "old": "8,79 €"
+  },
+  {
+   "product": "Bärenmarke Frische Milch",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Milch",
+   "until": "2026-12-12",
+   "url": "https://www.kaufda.de/Kiel/REWE/p-r101"
+  },
   {
    "product": "Hofgut Sahne-, Tafel-Meerrettich oder Gourmet Senf-Dill-Sauce",
    "price": "1,11 €",
