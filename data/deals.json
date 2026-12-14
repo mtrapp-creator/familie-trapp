@@ -1,6 +1,6 @@
 {
- "updated": 1797142550530,
- "catalogDay": "2026-12-13",
+ "updated": 1797229033403,
+ "catalogDay": "2026-12-14",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -74,6 +74,299 @@
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ziegenkase-angebot-71633399/",
    "size": "150 g"
+  },
+  {
+   "product": "Lidl Frisches Rinderhackfleisch",
+   "price": "9,49 €/kg",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Hackfleisch",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Norwegische Lachsseite mit Haut",
+   "price": "13,29 €/kg",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Lachs",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Rinder-Minutensteaks (Lidl Plus)",
+   "price": "4,99 €",
+   "size": "320 g",
+   "store": "lidl",
+   "cat": "Fleisch",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Frischer Schweinebauch mit Schwarte",
+   "price": "3,99 €/kg",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Fleisch",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Hähnchenbrustfilets",
+   "price": "16,49 €",
+   "size": "2 kg",
+   "store": "lidl",
+   "cat": "Fleisch",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "EDEKA Herzstücke Ziegenkäse",
+   "price": "2,59 €",
+   "size": "150 g",
+   "store": "edeka",
+   "cat": "Käse",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ziegenkase-angebot-71633399/"
+  },
+  {
+   "product": "EDEKA Herzstücke Gouda",
+   "price": "1,89 €",
+   "size": "250 g",
+   "store": "edeka",
+   "cat": "Käse",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-gouda-angebot-71633184/"
+  },
+  {
+   "product": "EDEKA Herzstücke Käsescheiben",
+   "price": "1,99 €",
+   "size": "175 g",
+   "store": "edeka",
+   "cat": "Käse",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-kasescheiben-angebot-71633201/"
+  },
+  {
+   "product": "Lidl Buttercroissant (Lidl Plus)",
+   "price": "0,98 €",
+   "size": "3 Stück",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Wienerle-Croissants (Lidl Plus)",
+   "price": "1,98 €",
+   "size": "3 Stück",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Kakao-Haselnuss-Berliner",
+   "price": "3,99 €",
+   "size": "10 Stück",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Birnen-Feigen-Haselnuss-Baguette",
+   "price": "1,99 €",
+   "size": "400 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Hähnchen-Oberkeulen",
+   "price": "6,99 €",
+   "size": "2 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Grobe Bratwurst vom Schwein",
+   "price": "4,99 €",
+   "size": "1,2 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Frische Hähnchenflügel (Lidl Plus)",
+   "price": "4,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Frisches Rinderhackfleisch",
+   "price": "9,49 €/kg",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Norwegische Lachsseite mit Haut",
+   "price": "13,29 €/kg",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "ALDI Speisemöhren",
+   "price": "1,11 €",
+   "size": "2 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+  },
+  {
+   "product": "ALDI Festkochende Speisekartoffeln",
+   "price": "2,99 €",
+   "size": "5 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+  },
+  {
+   "product": "ALDI Brokkoli",
+   "price": "0,99 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+  },
+  {
+   "product": "ALDI Romatomaten",
+   "price": "0,99 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+  },
+  {
+   "product": "ALDI Kernlose helle Tafeltrauben",
+   "price": "1,99 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+  },
+  {
+   "product": "REWE Beste Wahl Erdbeeren",
+   "price": "2,59 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-beste-wahl-erdbeeren-angebot-72635856/"
+  },
+  {
+   "product": "REWE Beste Wahl Knusperente",
+   "price": "5,29 €",
+   "size": "320 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-beste-wahl-knusperente-angebot-72635858/"
+  },
+  {
+   "product": "EDEKA Herzstücke Röstkaffee",
+   "price": "6,99 €",
+   "old": "13,98 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-rostkaffee-angebot-71632301/"
+  },
+  {
+   "product": "EDEKA Herzstücke Mein Mousse",
+   "price": "0,69 €",
+   "size": "75 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-mein-mousse-angebot-71630942/"
+  },
+  {
+   "product": "EDEKA Herzstücke Hähnchenbrust",
+   "price": "1,99 €/100 g",
+   "size": "100 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-hahnchenbrust-angebot-71633192/"
+  },
+  {
+   "product": "EDEKA Herzstücke Fürstenrolle",
+   "price": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-furstenrolle-angebot-71630939/"
+  },
+  {
+   "product": "EDEKA Herzstücke Mozartkugeln",
+   "price": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-mozartkugeln-angebot-71631650/"
+  },
+  {
+   "product": "EDEKA Genussmomente Lieblingspralinen",
+   "price": "4,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-genussmomente-lieblingspralinen-angebot-71631654/"
+  },
+  {
+   "product": "EDEKA Herzstücke Babykarotten",
+   "price": "0,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-babykarotten-angebot-71631695/"
+  },
+  {
+   "product": "EDEKA Herzstücke Fonds",
+   "price": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-fonds-angebot-71631703/"
+  },
+  {
+   "product": "EDEKA Koriander",
+   "price": "0,79 €",
+   "old": "0,89 €",
+   "size": "15 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-koriander-angebot-72492412/"
   }
  ]
 }
