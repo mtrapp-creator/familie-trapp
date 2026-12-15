@@ -1,79 +1,79 @@
 {
- "updated": 1797229033403,
- "catalogDay": "2026-12-14",
+ "updated": 1797315780133,
+ "catalogDay": "2026-12-15",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
    "product": "EDEKA Herzstücke Weidebutter",
    "price": "1,79 €",
+   "size": "250 g",
    "store": "edeka",
    "cat": "Butter",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-weidebutter-angebot-71632289/",
-   "size": "250 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-weidebutter-angebot-71632289/"
   },
   {
    "product": "EDEKA Herzstücke Weidebutter",
    "price": "1,79 €",
+   "size": "250 g",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-weidebutter-angebot-71632289/",
-   "size": "250 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-weidebutter-angebot-71632289/"
   },
   {
    "product": "EDEKA Herzstücke Brötchen",
    "price": "1,99 €",
+   "size": "480 g",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-brotchen-angebot-71632911/",
-   "size": "480 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-brotchen-angebot-71632911/"
   },
   {
    "product": "EDEKA Herzstücke Steinofenbrötchen",
    "price": "1,29 €",
+   "size": "560 g",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-steinofenbrotchen-angebot-71632914/",
-   "size": "560 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-steinofenbrotchen-angebot-71632914/"
   },
   {
    "product": "EDEKA Herzstücke Lieblingssaft",
    "price": "2,79 €",
+   "size": "1 l",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-lieblingssaft-angebot-71632927/",
-   "size": "1 l"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-lieblingssaft-angebot-71632927/"
   },
   {
    "product": "EDEKA Herzstücke Gouda",
    "price": "1,89 €",
+   "size": "250 g",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-gouda-angebot-71633184/",
-   "size": "250 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-gouda-angebot-71633184/"
   },
   {
    "product": "EDEKA Herzstücke Käsescheiben",
    "price": "1,99 €",
+   "size": "175 g",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-kasescheiben-angebot-71633201/",
-   "size": "175 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-kasescheiben-angebot-71633201/"
   },
   {
    "product": "EDEKA Herzstücke Ziegenkäse",
    "price": "2,59 €",
+   "size": "150 g",
    "store": "edeka",
    "cat": "Katalog",
    "until": "2027-01-02",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ziegenkase-angebot-71633399/",
-   "size": "150 g"
+   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ziegenkase-angebot-71633399/"
   },
   {
    "product": "Lidl Frisches Rinderhackfleisch",
@@ -367,6 +367,928 @@
    "cat": "Katalog",
    "until": "2026-12-19",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-koriander-angebot-72492412/"
+  },
+  {
+   "product": "Krombacher Pils oder alkoholfrei",
+   "price": "9,99 €",
+   "old": "17,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/krombacher-pils-oder-alkoholfrei-angebot-72636094/"
+  },
+  {
+   "product": "BLACK PRECIOUS Rinder-Rouladen",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/black-precious-rinder-rouladen-angebot-72636095/"
+  },
+  {
+   "product": "Meggle Feine Butter oder Streichzart",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/meggle-feine-butter-oder-streichzart-angebot-72636100/"
+  },
+  {
+   "product": "Ritter Sport Schokolade",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/ritter-sport-schokolade-angebot-72635947/"
+  },
+  {
+   "product": "Red Bull Energy Drink",
+   "price": "0,85 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/red-bull-energy-drink-angebot-72636096/"
+  },
+  {
+   "product": "Milka Schokolade",
+   "price": "2,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/milka-schokolade-angebot-72635955/"
+  },
+  {
+   "product": "Dallmayr Crema d'Oro",
+   "price": "12,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/dallmayr-crema-d-oro-angebot-72635953/"
+  },
+  {
+   "product": "Nescafé Gold löslicher Bohnenkaffee",
+   "price": "6,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/nescafe-gold-loslicher-bohnenkaffee-angebot-72635959/"
+  },
+  {
+   "product": "Tante Fanny Butter Blätterteig",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/tante-fanny-butter-blatterteig-angebot-72635865/"
+  },
+  {
+   "product": "REWE Beste Wahl Speisekartoffeln »Die Feinen«",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-beste-wahl-speisekartoffeln-die-feinen-angebot-72636591/"
+  },
+  {
+   "product": "Barilla Pesto Rosso",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/barilla-pesto-rosso-angebot-72636097/"
+  },
+  {
+   "product": "Tête de Moine Schweizer Schnittkäse",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/tete-de-moine-schweizer-schnittkase-angebot-72637102/"
+  },
+  {
+   "product": "REWE Feine Welt Feigen-Senfsauce",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-feigen-senfsauce-angebot-72636473/"
+  },
+  {
+   "product": "Fage Total griechischer Joghurt",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/fage-total-original-griechischer-joghurt-angebot-72635725/"
+  },
+  {
+   "product": "Sanella Streichfett",
+   "price": "1,39 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/sanella-streichfett-angebot-72635925/"
+  },
+  {
+   "product": "Ferrero Die Besten",
+   "price": "4,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/ferrero-die-besten-angebot-72635945/"
+  },
+  {
+   "product": "Altenburger Ziegenrolle Natur",
+   "price": "2,39 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/altenburger-ziegenrolle-natur-angebot-72637105/"
+  },
+  {
+   "product": "REWE Feine Welt Kodiak Wildlachs oder Graved Wildlachs",
+   "price": "4,89 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-kodiak-wildlachs-oder-graved-wildlachs-angebot-72636467/"
+  },
+  {
+   "product": "REWE Feine Welt Mousse",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-mousse-angebot-72637454/"
+  },
+  {
+   "product": "Mederano de Freixenet oder Mia Wein",
+   "price": "2,99 €",
+   "old": "4,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/mederano-de-freixenet-oder-mia-wein-angebot-72636101/"
+  },
+  {
+   "product": "Coppenrath & Wiese Bunte Sahne Platte Auslese",
+   "price": "8,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/coppenrath-wiese-bunte-sahne-platte-auslese-angebot-72635717/"
+  },
+  {
+   "product": "Heinz Sauce",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/heinz-sauce-angebot-72635414/"
+  },
+  {
+   "product": "Leerdammer Original",
+   "price": "1,11 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/leerdammer-original-angebot-72636099/"
+  },
+  {
+   "product": "Zitronen",
+   "price": "1,00 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/zitronen-angebot-72636098/"
+  },
+  {
+   "product": "REWE Feine Welt Mais-Hähnchenschnitzel",
+   "price": "17,90 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-mais-hahnchenschnitzel-angebot-72636595/"
+  },
+  {
+   "product": "Thomy Delikatess Mayonnaise oder Remoulade",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/thomy-delikatess-mayonnaise-oder-remoulade-angebot-72635413/"
+  },
+  {
+   "product": "Complete Organics Bio Mildes Kimchi",
+   "price": "3,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/complete-organics-bio-mildes-kimchi-angebot-72635864/"
+  },
+  {
+   "product": "REWE Feine Welt Wildpreiselbeeren",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-wildpreiselbeeren-angebot-72636469/"
+  },
+  {
+   "product": "REWE Feine Welt Cannoli",
+   "price": "2,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-cannoli-angebot-72637453/"
+  },
+  {
+   "product": "Landliebe Sahnepudding Schokolade",
+   "price": "0,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/landliebe-sahnepudding-schokolade-angebot-72635920/"
+  },
+  {
+   "product": "Lindt Pralinés Classic",
+   "price": "6,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/lindt-pralines-classic-angebot-72635956/"
+  },
+  {
+   "product": "Jacobs Lungo Kaffee",
+   "price": "4,44 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/jacobs-lungo-kaffee-angebot-72635954/"
+  },
+  {
+   "product": "Jacobs Krönung",
+   "price": "4,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/jacobs-kronung-angebot-72635958/"
+  },
+  {
+   "product": "REWE Marinierte Rinder-Rouladen",
+   "price": "2,19 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "REWE Suppenfleisch Querrippe vom Jungbullen",
+   "price": "1,39 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "REWE Hackfleisch gemischt (Bedientheke)",
+   "price": "1,11 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "REWE Kalbs-Leber",
+   "price": "1,79 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "REWE Schweine-Stielkotelett",
+   "price": "0,79 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "REWE Frische Puten-Brust oder -Schnitzel",
+   "price": "1,59 €",
+   "size": "100 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Rote Bio Tafeläpfel",
+   "price": "1,89 €",
+   "size": "550 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Riesenorangen",
+   "price": "3,99 €",
+   "size": "2,5 kg",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Gold Ananas Extra Sweet",
+   "price": "1,99 €",
+   "size": "1 kg",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Grüne Tafelbirnen",
+   "price": "1,69 €",
+   "size": "1 kg",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Passionsfrucht",
+   "price": "0,59 €",
+   "size": "Stück",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Grüne Kiwi",
+   "price": "0,33 €",
+   "size": "Stück",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+  },
+  {
+   "product": "Wilhelm Brandenburg Salami",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Timmendorfer Landwurst",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Käserebellen Nuss Rebell",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Le Rustique Le Grand Rustique",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Stilfser Käse",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Käserei Champignon Cambozola",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Duroc Serrano-Schinken",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Beemster mild",
+   "price": "1,39 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Metzger-Kochschinken Natur",
+   "price": "2,19 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Rote Hexe",
+   "price": "2,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Söbbeke Grienkenschmied",
+   "price": "2,19 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/rewe-de"
+  },
+  {
+   "product": "Lavazza Classic Caffè Crema",
+   "price": "ab 0,99 €",
+   "old": "19,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Gut & Günstig Tafeltrauben hell",
+   "price": "1,99 €",
+   "old": "2,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Kühne Rotkohl",
+   "price": "ab 0,99 €",
+   "old": "2,09 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Gut & Günstig Gemischtes Hackfleisch",
+   "price": "4,99 €",
+   "old": "6,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Meggle Joghurtbutter",
+   "price": "0,99 €",
+   "old": "2,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Coca-Cola Kombikiste",
+   "price": "9,99 €",
+   "old": "16,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Mövenpick Eis Chocolate Chips",
+   "price": "ab 1,49 €",
+   "old": "3,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Barilla Pasta",
+   "price": "ab 0,69 €",
+   "old": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Milram deutscher Schnittkäse",
+   "price": "ab 1,29 €",
+   "old": "2,59 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Haribo Lakritz",
+   "price": "0,79 €",
+   "old": "1,19 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Gut & Günstig Speisezwiebeln",
+   "price": "1,79 €",
+   "old": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Gutfleisch Schinken-Krustenbraten",
+   "price": "5,99 €",
+   "old": "9,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Meggle Feine Butter, Joghurt Butter oder Streichzart",
+   "price": "0,99 €",
+   "size": "250 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3961599"
+  },
+  {
+   "product": "Mövenpick Eis",
+   "price": "1,69 €",
+   "size": "800-850 ml",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3961599"
+  },
+  {
+   "product": "Barilla italienische Teigwaren",
+   "price": "0,79 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3961599"
+  },
+  {
+   "product": "Lavazza Caffè Crema oder Espresso",
+   "price": "9,99 €",
+   "size": "1 kg",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3955122"
+  },
+  {
+   "product": "Rotkäppchen Sekt oder Fruchtsecco",
+   "price": "2,19 €",
+   "size": "0,75 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3955122"
+  },
+  {
+   "product": "Warsteiner Pilsener",
+   "price": "9,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3955122"
+  },
+  {
+   "product": "EDEKA Herzstücke Granatapfelkerne",
+   "price": "2,99 €",
+   "size": "100 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-magazin-3928051"
+  },
+  {
+   "product": "EDEKA Herzstücke Kaffee",
+   "price": "14,99 €",
+   "size": "850 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-magazin-3928051"
+  },
+  {
+   "product": "Bellasan Olivenöl",
+   "price": "3,99 €",
+   "old": "4,99 €",
+   "size": "1 l",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Bellasan Natives Olivenöl Extra",
+   "price": "5,49 €",
+   "old": "5,99 €",
+   "size": "1 l",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Primadonna Olivenöl",
+   "price": "3,99 €",
+   "old": "4,99 €",
+   "size": "1 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Primadonna Natives Olivenöl Extra",
+   "price": "5,49 €",
+   "old": "5,99 €",
+   "size": "1 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Deluxe Griechisches Natives Olivenöl Extra Chania Kritis",
+   "price": "6,99 €",
+   "size": "1 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "De Cecco Olivenöl",
+   "price": "5,99 €",
+   "size": "1 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Deluxe Macarons in Geschenkbox",
+   "price": "3,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Sansibar Deluxe ASC Tapas Garnelen",
+   "price": "1,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Kinder Milchschnitte",
+   "price": "3,29 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Nescafé Cappuccino",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Grünländer Käsescheiben XXL Würzig",
+   "price": "2,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Deluxe Rehkeule",
+   "price": "15,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Kania Saucen-Box",
+   "price": "4,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Deluxe Dessert",
+   "price": "2,49 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/schoenberg-holstein/lidl"
+  },
+  {
+   "product": "Lidl Weltmeisterbrötchen (3 für 2)",
+   "price": "0,78 €",
+   "size": "3 Stück",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "Lidl Brioche-Croissant mit Cremefüllung",
+   "price": "0,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
+  },
+  {
+   "product": "ALDI Multinorm Heißgetränk",
+   "price": "1,19 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+  },
+  {
+   "product": "Krombacher Pils oder alkoholfrei",
+   "price": "9,99 €",
+   "old": "17,99 €",
+   "store": "rewe",
+   "cat": "Bier",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/krombacher-pils-oder-alkoholfrei-angebot-72636094/"
+  },
+  {
+   "product": "Warsteiner Pilsener",
+   "price": "9,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "edeka",
+   "cat": "Bier",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3955122"
+  },
+  {
+   "product": "Lavazza Caffè Crema oder Espresso",
+   "price": "9,99 €",
+   "size": "1 kg",
+   "store": "edeka",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3955122"
+  },
+  {
+   "product": "Dallmayr Crema d'Oro",
+   "price": "12,99 €",
+   "store": "rewe",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/dallmayr-crema-d-oro-angebot-72635953/"
+  },
+  {
+   "product": "Jacobs Krönung",
+   "price": "4,99 €",
+   "store": "rewe",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/jacobs-kronung-angebot-72635958/"
+  },
+  {
+   "product": "Meggle Feine Butter oder Streichzart",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Butter",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/meggle-feine-butter-oder-streichzart-angebot-72636100/"
+  },
+  {
+   "product": "Meggle Joghurtbutter",
+   "price": "0,99 €",
+   "old": "2,79 €",
+   "store": "edeka",
+   "cat": "Butter",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Leerdammer Original",
+   "price": "1,11 €",
+   "store": "rewe",
+   "cat": "Käse",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/leerdammer-original-angebot-72636099/"
+  },
+  {
+   "product": "REWE Feine Welt Kodiak Wildlachs oder Graved Wildlachs",
+   "price": "4,89 €",
+   "store": "rewe",
+   "cat": "Lachs",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-feine-welt-kodiak-wildlachs-oder-graved-wildlachs-angebot-72636467/"
+  },
+  {
+   "product": "Bellasan Olivenöl",
+   "price": "3,99 €",
+   "old": "4,99 €",
+   "size": "1 l",
+   "store": "aldi",
+   "cat": "Olivenöl",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Bellasan Natives Olivenöl Extra",
+   "price": "5,49 €",
+   "old": "5,99 €",
+   "size": "1 l",
+   "store": "aldi",
+   "cat": "Olivenöl",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Primadonna Olivenöl",
+   "price": "3,99 €",
+   "old": "4,99 €",
+   "size": "1 l",
+   "store": "lidl",
+   "cat": "Olivenöl",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Olivenoel"
+  },
+  {
+   "product": "Rotkäppchen Sekt oder Fruchtsecco",
+   "price": "2,19 €",
+   "size": "0,75 l",
+   "store": "edeka",
+   "cat": "Sekt",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-prospekt-3955122"
+  },
+  {
+   "product": "Mederano de Freixenet oder Mia Wein",
+   "price": "2,99 €",
+   "old": "4,49 €",
+   "store": "rewe",
+   "cat": "Wein",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/mederano-de-freixenet-oder-mia-wein-angebot-72636101/"
+  },
+  {
+   "product": "Gut & Günstig Gemischtes Hackfleisch",
+   "price": "4,99 €",
+   "old": "6,99 €",
+   "store": "edeka",
+   "cat": "Hackfleisch",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/laboe/edeka"
   }
  ]
 }
