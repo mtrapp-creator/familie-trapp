@@ -1,6 +1,6 @@
 {
- "updated": 1797315780133,
- "catalogDay": "2026-12-15",
+ "updated": 1797402069027,
+ "catalogDay": "2026-12-16",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -1289,6 +1289,24 @@
    "cat": "Hackfleisch",
    "until": "2026-12-19",
    "url": "https://www.meinprospekt.de/laboe/edeka"
+  },
+  {
+   "product": "Président Meersalz-Butter",
+   "price": "2,49 €",
+   "size": "250 g",
+   "store": "aldi",
+   "cat": "Butter",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/kiel/angebote/butter"
+  },
+  {
+   "product": "Président Meersalz-Butter",
+   "price": "2,49 €",
+   "size": "250 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.meinprospekt.de/kiel/angebote/butter"
   }
  ]
 }
