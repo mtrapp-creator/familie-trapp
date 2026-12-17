@@ -1,6 +1,6 @@
 {
- "updated": 1797402069027,
- "catalogDay": "2026-12-16",
+ "updated": 1797488191444,
+ "catalogDay": "2026-12-17",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -1307,6 +1307,229 @@
    "cat": "Katalog",
    "until": "2026-12-19",
    "url": "https://www.meinprospekt.de/kiel/angebote/butter"
+  },
+  {
+   "product": "Dithmarscher Geflügel Junge Deutsche Gans",
+   "price": "13,99 €",
+   "old": "16,99 €",
+   "store": "famila",
+   "cat": "Fleisch",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Block House Rinderfilet",
+   "price": "4,44 €",
+   "store": "famila",
+   "cat": "Fleisch",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Bitburger Premium Pils (Kasten)",
+   "price": "10,99 €",
+   "store": "famila",
+   "cat": "Bier",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Erdinger Weißbier oder Brauhaus (Kasten)",
+   "price": "13,99 €",
+   "store": "famila",
+   "cat": "Bier",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Allgäuer Büble Edelbräu (Kasten)",
+   "price": "13,99 €",
+   "store": "famila",
+   "cat": "Bier",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Freixenet Carta Premium",
+   "price": "3,66 €",
+   "store": "famila",
+   "cat": "Sekt",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Entr'amis oder Cielo Primitivo Puglia",
+   "price": "4,99 €",
+   "store": "famila",
+   "cat": "Wein",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Oatly! Haferdrink Barista",
+   "price": "1,69 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Nescafé Dolce Gusto Kapseln",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Tante Fanny Blätterteig",
+   "price": "1,29 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Jägerfrühstück oder Landleberwurst",
+   "price": "1,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Coppenrath & Wiese Unsere Goldstücke kernig & kräftig",
+   "price": "1,69 €",
+   "old": "3,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "demeter Bio-Speise-Möhren",
+   "price": "2,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Storck Werther's Original",
+   "price": "1,49 €",
+   "old": "1,77 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Barilla italienische Teigwaren",
+   "price": "0,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Roma-Snacktomaten",
+   "price": "1,79 €",
+   "old": "1,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Frietsch Kräuter-Seitlinge oder Champignons",
+   "price": "1,99 €",
+   "old": "2,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Arla Skyr",
+   "price": "1,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Miracel Whip",
+   "price": "1,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Ferrero Rocher",
+   "price": "3,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "merci lovelies",
+   "price": "2,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Jaus Pinsa",
+   "price": "2,22 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Störtebeker Entdeckerkiste Nordsee Edition",
+   "price": "14,99 €",
+   "old": "19,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "deit Limonade zuckerfrei (Kasten)",
+   "price": "8,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote"
+  },
+  {
+   "product": "Arla Frische Milch 1,5 %",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Milch",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Milch"
+  },
+  {
+   "product": "Arla Laktosefreie Frische Milch",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Milch",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Milch"
+  },
+  {
+   "product": "Barilla Pastasaucen-Spezialitäten",
+   "price": "2,69 €",
+   "old": "4,19 €",
+   "store": "edeka",
+   "cat": "Lasagne Sausse",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Angebote/Nudelsauce"
   }
  ]
 }
