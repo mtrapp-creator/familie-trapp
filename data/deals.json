@@ -1,6 +1,6 @@
 {
- "updated": 1797488191444,
- "catalogDay": "2026-12-17",
+ "updated": 1797574890353,
+ "catalogDay": "2026-12-18",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -1530,6 +1530,127 @@
    "cat": "Lasagne Sausse",
    "until": "2026-12-19",
    "url": "https://www.kaufda.de/Angebote/Nudelsauce"
+  },
+  {
+   "product": "Valess Crispy Sticks",
+   "price": "2,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "nimm2 Lachgummi",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Florette Babyspinat",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Rügenwalder Mühle Vegane Mühlen Salami",
+   "price": "1,11 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Meica Mini Wini",
+   "price": "3,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Alpro Mandeldrink Ungesüßt",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Gutfried Geflügel-Fleischwurst",
+   "price": "1,59 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "funny-frisch Ofen Chips",
+   "price": "0,89 €",
+   "old": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Bürger Kartoffel-Schupfnudeln",
+   "price": "3,69 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Pfanni Kartoffel Knödel",
+   "price": "1,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Kühlmann Omas Kartoffelsalat",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Barilla Collezione",
+   "price": "1,29 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "Coppenrath & Wiese feinste Sahnetorte",
+   "price": "8,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "iglo Filegro / Fischstäbchen XXL",
+   "price": "3,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
+  },
+  {
+   "product": "GAZI Schafkäse",
+   "price": "4,99 €",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2026-12-19",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Lebensmittel"
   }
  ]
 }
