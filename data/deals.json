@@ -1,6 +1,6 @@
 {
- "updated": 1797834510399,
- "catalogDay": "2026-12-21",
+ "updated": 1797920241010,
+ "catalogDay": "2026-12-22",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -809,6 +809,205 @@
    "cat": "Katalog",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ingwer-shot-xxl-angebot-71632928/"
+  },
+  {
+   "product": "Weihenstephan Haltbare Milch 1,5 %",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Milch",
+   "until": "2026-12-24",
+   "url": "https://www.kaufda.de/Angebote/Milch"
+  },
+  {
+   "product": "Bärenmarke Frische Milch",
+   "price": "0,99 €",
+   "old": "1,59 €",
+   "size": "1 l",
+   "store": "aldi",
+   "cat": "Milch",
+   "until": "2026-12-24",
+   "url": "https://www.kaufda.de/Angebote/Milch"
+  },
+  {
+   "product": "Kerrygold Original Irische Butter oder Extra",
+   "price": "0,99 €",
+   "old": "3,29 €",
+   "size": "250 g",
+   "store": "rewe",
+   "cat": "Butter",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Weihenstephan Haltbare Milch 1,5 %",
+   "price": "0,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-24",
+   "url": "https://www.kaufda.de/Angebote/Milch"
+  },
+  {
+   "product": "Bärenmarke Frische Milch",
+   "price": "0,99 €",
+   "old": "1,59 €",
+   "size": "1 l",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-24",
+   "url": "https://www.kaufda.de/Angebote/Milch"
+  },
+  {
+   "product": "Kerrygold Original Irische Butter oder Extra",
+   "price": "0,99 €",
+   "old": "3,29 €",
+   "size": "250 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Knorr Fix Bolognese oder Air Fryer Hackbällchen",
+   "price": "0,39 €",
+   "old": "1,19 €",
+   "size": "38 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Grünländer Käsescheiben",
+   "price": "1,49 €",
+   "old": "2,69 €",
+   "size": "140 g",
+   "store": "rewe",
+   "cat": "Käse",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Grünländer Käsescheiben",
+   "price": "1,49 €",
+   "old": "2,69 €",
+   "size": "140 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "McCain Kroketten",
+   "price": "1,69 €",
+   "old": "2,99 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "McCain Kroketten Trio",
+   "price": "1,69 €",
+   "old": "2,99 €",
+   "size": "600 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-26",
+   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Melitta Auslese Kaffee",
+   "price": "4,99 €",
+   "old": "8,49 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Melitta Auslese Kaffee",
+   "price": "4,99 €",
+   "old": "8,49 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Original Wagner Steinofen Pizza Salami",
+   "price": "1,49 €",
+   "old": "3,49 €",
+   "size": "320 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Frosta Kleine Mahlzeit",
+   "price": "1,99 €",
+   "size": "375 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Kinder Bueno",
+   "price": "2,99 €",
+   "size": "10 x 21,5 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Mars Snickers oder Twix",
+   "price": "1,99 €",
+   "size": "5 x 50 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Marabou Milchschokolade",
+   "price": "2,99 €",
+   "size": "170 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "Maggi 5 Minuten Terrine Nudeln in Rahmsauce",
+   "price": "0,99 €",
+   "size": "61 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "REWE Beste Wahl Barbarie-Entenbrust",
+   "price": "6,49 €",
+   "size": "400 g",
+   "store": "rewe",
+   "cat": "Fleisch",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
+  },
+  {
+   "product": "REWE Beste Wahl Barbarie-Entenbrust",
+   "price": "6,49 €",
+   "size": "400 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2026-12-27",
+   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
   }
  ]
 }
