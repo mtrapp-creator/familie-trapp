@@ -1,6 +1,6 @@
 {
- "updated": 1798265776984,
- "catalogDay": "2026-12-26",
+ "updated": 1798352193756,
+ "catalogDay": "2026-12-27",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -240,15 +240,6 @@
    "url": "https://www.kaufda.de/Angebote/Olivenoel"
   },
   {
-   "product": "Jules Mumm Sekt, versch. Sorten",
-   "price": "3,69 €",
-   "size": "0,75 l",
-   "store": "edeka",
-   "cat": "Sekt",
-   "until": "2026-12-26",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/jules-mumm-sekt-angebot-73243043/"
-  },
-  {
    "product": "Original Wagner Flammkuchen",
    "price": "1,49 €",
    "size": "300 g",
@@ -353,15 +344,6 @@
    "url": "https://www.prospektangebote.de/anzeigen/angebote/famila-nord-ost-prospekt-3961850"
   },
   {
-   "product": "Jules Mumm Sekt, versch. Sorten",
-   "price": "3,69 €",
-   "size": "0,75 l",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-26",
-   "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/jules-mumm-sekt-angebot-73243043/"
-  },
-  {
    "product": "EDEKA Genussmomente Crème Brûlée",
    "price": "1,99 €",
    "store": "edeka",
@@ -385,76 +367,6 @@
    "cat": "Katalog",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ingwer-shot-xxl-angebot-71632928/"
-  },
-  {
-   "product": "Kerrygold Original Irische Butter oder Extra",
-   "price": "0,99 €",
-   "old": "3,29 €",
-   "size": "250 g",
-   "store": "rewe",
-   "cat": "Butter",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
-  },
-  {
-   "product": "Kerrygold Original Irische Butter oder Extra",
-   "price": "0,99 €",
-   "old": "3,29 €",
-   "size": "250 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
-  },
-  {
-   "product": "Knorr Fix Bolognese oder Air Fryer Hackbällchen",
-   "price": "0,39 €",
-   "old": "1,19 €",
-   "size": "38 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
-  },
-  {
-   "product": "Grünländer Käsescheiben",
-   "price": "1,49 €",
-   "old": "2,69 €",
-   "size": "140 g",
-   "store": "rewe",
-   "cat": "Käse",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
-  },
-  {
-   "product": "Grünländer Käsescheiben",
-   "price": "1,49 €",
-   "old": "2,69 €",
-   "size": "140 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
-  },
-  {
-   "product": "McCain Kroketten",
-   "price": "1,69 €",
-   "old": "2,99 €",
-   "size": "500 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
-  },
-  {
-   "product": "McCain Kroketten Trio",
-   "price": "1,69 €",
-   "old": "2,99 €",
-   "size": "600 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-26",
-   "url": "https://www.rewe.de/marktseite/schoenberg-holstein/561234/rewe-markt-kuhlenkamp-1-c/"
   },
   {
    "product": "Melitta Auslese Kaffee",
