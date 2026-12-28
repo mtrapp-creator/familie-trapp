@@ -1,6 +1,6 @@
 {
- "updated": 1798352193756,
- "catalogDay": "2026-12-27",
+ "updated": 1798439051850,
+ "catalogDay": "2026-12-28",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -198,22 +198,6 @@
    "url": "https://www.kaufda.de/Angebote/Olivenoel"
   },
   {
-   "product": "Bitburger Pils oder alkoholfrei (Kasten)",
-   "price": "9,99 €",
-   "store": "rewe",
-   "cat": "Bier",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/bitburger-pils-oder-alkoholfrei-angebot-73159330/"
-  },
-  {
-   "product": "Radeberger Pilsner (Kasten)",
-   "price": "10,49 €",
-   "store": "rewe",
-   "cat": "Bier",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/radeberger-pilsner-angebot-73159647/"
-  },
-  {
    "product": "EDEKA Herzstücke Kaffee",
    "price": "14,99 €",
    "size": "850 g",
@@ -238,83 +222,6 @@
    "cat": "Olivenöl",
    "until": "2026-12-31",
    "url": "https://www.kaufda.de/Angebote/Olivenoel"
-  },
-  {
-   "product": "Original Wagner Flammkuchen",
-   "price": "1,49 €",
-   "size": "300 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/anzeigen/angebote/rewe-prospekt-3971717"
-  },
-  {
-   "product": "Knoppers Nussriegel",
-   "price": "1,49 €",
-   "size": "200 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/anzeigen/angebote/rewe-prospekt-3971717"
-  },
-  {
-   "product": "Lorenz Pommels",
-   "price": "0,88 €",
-   "size": "75 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/lorenz-pommels-angebot-73159159/"
-  },
-  {
-   "product": "Tchibo Feine Milde oder Caffè Crema Kaffeepads",
-   "price": "4,99 €",
-   "size": "252 g (36 Pads)",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/tchibo-feine-milde-oder-caffe-crema-kaffee-angebot-73159979/"
-  },
-  {
-   "product": "Coca-Cola, Fanta, Sprite oder Mezzo Mix (Kasten)",
-   "price": "9,99 €",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/coca-cola-fanta-sprite-oder-mezzo-mix-angebot-73159156/"
-  },
-  {
-   "product": "Bitburger Pils oder alkoholfrei (Kasten)",
-   "price": "9,99 €",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/bitburger-pils-oder-alkoholfrei-angebot-73159330/"
-  },
-  {
-   "product": "Radeberger Pilsner (Kasten)",
-   "price": "10,49 €",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/radeberger-pilsner-angebot-73159647/"
-  },
-  {
-   "product": "Jack Daniel's Tennessee Whiskey",
-   "price": "14,49 €",
-   "old": "19,99 €",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/jack-daniel-s-tennessee-whiskey-angebot-73159161/"
-  },
-  {
-   "product": "Coppenrath & Wiese Meistertorte",
-   "price": "3,00 €",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/coppenrath-wiese-meistertorte-angebot-73159619/"
   },
   {
    "product": "Omas Hamburger oder Holsteiner Kartoffelsalat",
@@ -369,99 +276,6 @@
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ingwer-shot-xxl-angebot-71632928/"
   },
   {
-   "product": "Melitta Auslese Kaffee",
-   "price": "4,99 €",
-   "old": "8,49 €",
-   "size": "500 g",
-   "store": "rewe",
-   "cat": "Bohnen Kaffee",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Melitta Auslese Kaffee",
-   "price": "4,99 €",
-   "old": "8,49 €",
-   "size": "500 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Original Wagner Steinofen Pizza Salami",
-   "price": "1,49 €",
-   "old": "3,49 €",
-   "size": "320 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Frosta Kleine Mahlzeit",
-   "price": "1,99 €",
-   "size": "375 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Kinder Bueno",
-   "price": "2,99 €",
-   "size": "10 x 21,5 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Mars Snickers oder Twix",
-   "price": "1,99 €",
-   "size": "5 x 50 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Marabou Milchschokolade",
-   "price": "2,99 €",
-   "size": "170 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "Maggi 5 Minuten Terrine Nudeln in Rahmsauce",
-   "price": "0,99 €",
-   "size": "61 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "REWE Beste Wahl Barbarie-Entenbrust",
-   "price": "6,49 €",
-   "size": "400 g",
-   "store": "rewe",
-   "cat": "Fleisch",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
-   "product": "REWE Beste Wahl Barbarie-Entenbrust",
-   "price": "6,49 €",
-   "size": "400 g",
-   "store": "rewe",
-   "cat": "Katalog",
-   "until": "2026-12-27",
-   "url": "https://www.rewe.de/angebote/kiel/561245/rewe-landskroner-weg-2/"
-  },
-  {
    "product": "COMBINO Lasagne",
    "price": "0,99 €",
    "old": "1,19 €",
@@ -497,6 +311,604 @@
    "cat": "Katalog",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/anzeigen/angebote/famila-nord-ost-prospekt-3961850"
+  },
+  {
+   "product": "Veltins Pilsener (Kasten)",
+   "price": "10,99 €",
+   "old": "17,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Red Bull Energy Drink",
+   "price": "0,99 €",
+   "size": "0,25 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Nutella",
+   "price": "2,99 €",
+   "old": "3,99 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Ben & Jerry's Ice Cream Half Baked",
+   "price": "3,29 €",
+   "old": "6,99 €",
+   "size": "465 ml",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Heineken Premium Beer (Kasten)",
+   "price": "15,99 €",
+   "size": "20x0,4 l / 28x0,25 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Mars Celebrations",
+   "price": "2,79 €",
+   "old": "4,49 €",
+   "size": "173 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Frosta High Protein Hähnchen mit Reis & Brokkoli",
+   "price": "4,44 €",
+   "old": "5,99 €",
+   "size": "500 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Beck's Pils (Kasten)",
+   "price": "9,99 €",
+   "old": "19,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Berentzen Minis Partybecher",
+   "price": "8,99 €",
+   "size": "27x0,02 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Mumm Jahrgangssekt",
+   "price": "3,69 €",
+   "old": "6,49 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Le Rustique Raclette ohne Rinde",
+   "price": "4,44 €",
+   "size": "360 g",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "REWE Schweine-Lachsbraten ohne Knochen (je 100 g)",
+   "price": "0,77 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/schweine-lachsbraten-ohne-knochen-angebot-73736837/"
+  },
+  {
+   "product": "Galbani Mozzarella Maxi",
+   "price": "1,99 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/galbani-mozzarella-maxi-angebot-73736363/"
+  },
+  {
+   "product": "Lauchzwiebeln (Ägypten)",
+   "price": "0,49 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/agypten-lauchzwiebeln-angebot-73736423/"
+  },
+  {
+   "product": "REWE Beste Wahl Snack Frikadellen",
+   "price": "1,79 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/rewe-beste-wahl-snack-frikadellen-angebot-73736571/"
+  },
+  {
+   "product": "Nescafé Concentrate",
+   "price": "4,44 €",
+   "store": "rewe",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/nescafe-concentrate-angebot-73736610/"
+  },
+  {
+   "product": "Rinderfilet (je 100 g)",
+   "price": "4,79 €",
+   "size": "100 g",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rinderfilet-angebot-73735779/"
+  },
+  {
+   "product": "Filet vom Sockeye-Lachs (je 100 g)",
+   "price": "4,99 €",
+   "size": "100 g",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/filet-vom-sockeye-lachs-angebot-72684845/"
+  },
+  {
+   "product": "Henglein Frischer Blätterteig",
+   "price": "1,29 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/henglein-frischer-blatterteig-angebot-73735229/"
+  },
+  {
+   "product": "Rindergulasch aus der Keule",
+   "price": "15,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rindergulasch-aus-der-keule-angebot-73735505/"
+  },
+  {
+   "product": "Nordseekrabbensalat",
+   "price": "3,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/nordseekrabbensalat-angebot-72671001/"
+  },
+  {
+   "product": "Sammlachs oder Stremellachs",
+   "price": "4,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/sammlachs-oder-stremellachs-angebot-72671004/"
+  },
+  {
+   "product": "Kingklip-Filet",
+   "price": "2,99 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/kingklip-fisch-angebot-72671035/"
+  },
+  {
+   "product": "Winnipeg-Zanderfilet",
+   "price": "3,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/winnipeg-zanderfilet-angebot-72671037/"
+  },
+  {
+   "product": "Lachs-Scallops-Spieß",
+   "price": "5,49 €",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/lachs-scallops-spiess-angebot-72684847/"
+  },
+  {
+   "product": "Ben & Jerry's Ice Cream",
+   "price": "3,66 €",
+   "size": "465 ml",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/standorte/kiel"
+  },
+  {
+   "product": "Frosta Hühner Frikassee",
+   "price": "2,59 €",
+   "size": "500 g",
+   "store": "famila",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/standorte/kiel"
+  },
+  {
+   "product": "Rama Culinesse XXL",
+   "price": "1,99 €",
+   "size": "0,7 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Crownfield zarte Haferflocken XXL",
+   "price": "1,19 €",
+   "size": "1 kg",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Sondey Doppelkekse XXL",
+   "price": "1,59 €",
+   "size": "550 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Snack Day Tortilla Chips XXL",
+   "price": "1,29 €",
+   "size": "375 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "KuchenZauber Crêpes XXL Kakao-Creme",
+   "price": "3,99 €",
+   "size": "576 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Babybel Mini Original",
+   "price": "2,99 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Emmi Raclette Classic",
+   "price": "2,99 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Milbona Selection Raclette Käse",
+   "price": "1,99 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Dulano Delikatess Bacon XXL",
+   "price": "1,99 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Milram Frühlingsquark, Sour Cream oder Zaziki",
+   "price": "1,99 €",
+   "size": "379 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Meggle Kräuterbutter-Brot XXL",
+   "price": "1,79 €",
+   "size": "250 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Knorr Schlemmersaucen gekühlt",
+   "price": "0,99 €",
+   "size": "250 ml",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland cremiger Joghurt 3,8 %",
+   "price": "1,79 €",
+   "size": "4x150 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland Landkäse oder Gouda",
+   "price": "2,49 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland Körner Krusti",
+   "price": "1,99 €",
+   "size": "380 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland Fruchtmark",
+   "price": "1,15 €",
+   "size": "360 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland Hafer Cookies",
+   "price": "2,19 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland haltbare Milch 1,5 %",
+   "price": "1,15 €",
+   "size": "1 l",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Pringles",
+   "price": "1,39 €",
+   "old": "2,79 €",
+   "size": "185 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.mydealz.de/deals/lidl-filiale-ab-2812-0201-pringles-185-g-fur-133-eur-mit-lidl-plus-ohne-plus-139-eur-statt-uvp-279-eur-2899686"
+  },
+  {
+   "product": "Zucchini",
+   "price": "1,59 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Mini-Gurken",
+   "price": "1,59 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Rote Zwiebeln",
+   "price": "0,99 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Speisemöhren",
+   "price": "1,11 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Raclette-Kartoffeln",
+   "price": "1,39 €",
+   "size": "1,5 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Grüne Kiwi (Stück)",
+   "price": "0,22 €",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Helle Tafeltrauben kernlos",
+   "price": "1,99 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Limetten",
+   "price": "1,39 €",
+   "size": "4 Stück",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Veltins Pilsener (Kasten)",
+   "price": "10,99 €",
+   "old": "17,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "rewe",
+   "cat": "Bier",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Beck's Pils (Kasten)",
+   "price": "9,99 €",
+   "old": "19,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "rewe",
+   "cat": "Bier",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Heineken Premium Beer (Kasten)",
+   "price": "15,99 €",
+   "size": "20x0,4 l / 28x0,25 l",
+   "store": "rewe",
+   "cat": "Bier",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Mumm Jahrgangssekt",
+   "price": "3,69 €",
+   "old": "6,49 €",
+   "size": "0,75 l",
+   "store": "rewe",
+   "cat": "Sekt",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Le Rustique Raclette ohne Rinde",
+   "price": "4,44 €",
+   "size": "360 g",
+   "store": "rewe",
+   "cat": "Käse",
+   "until": "2027-01-02",
+   "url": "https://www.rewe.de/angebote/schoenberg-holstein/561234/rewe-kuhlenkamp-1-c/"
+  },
+  {
+   "product": "Bioland Landkäse oder Gouda",
+   "price": "2,49 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Käse",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Emmi Raclette Classic",
+   "price": "2,99 €",
+   "size": "200 g",
+   "store": "lidl",
+   "cat": "Käse",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Bioland haltbare Milch 1,5 %",
+   "price": "1,15 €",
+   "size": "1 l",
+   "store": "lidl",
+   "cat": "Milch",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/lidl-prospekt-28-12-2026-alles-fuer-euer-raclette/"
+  },
+  {
+   "product": "Filet vom Sockeye-Lachs (je 100 g)",
+   "price": "4,99 €",
+   "size": "100 g",
+   "store": "famila",
+   "cat": "Lachs",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/filet-vom-sockeye-lachs-angebot-72684845/"
+  },
+  {
+   "product": "Sammlachs oder Stremellachs",
+   "price": "4,99 €",
+   "store": "famila",
+   "cat": "Lachs",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/sammlachs-oder-stremellachs-angebot-72671004/"
+  },
+  {
+   "product": "Rinderfilet (je 100 g)",
+   "price": "4,79 €",
+   "size": "100 g",
+   "store": "famila",
+   "cat": "Fleisch",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rinderfilet-angebot-73735779/"
+  },
+  {
+   "product": "REWE Schweine-Lachsbraten ohne Knochen (je 100 g)",
+   "price": "0,77 €",
+   "store": "rewe",
+   "cat": "Fleisch",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/rewe/angebote/schweine-lachsbraten-ohne-knochen-angebot-73736837/"
+  },
+  {
+   "product": "Rindergulasch aus der Keule",
+   "price": "15,99 €",
+   "store": "famila",
+   "cat": "Fleisch",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rindergulasch-aus-der-keule-angebot-73735505/"
   }
  ]
 }
