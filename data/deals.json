@@ -1,6 +1,6 @@
 {
- "updated": 1798439051850,
- "catalogDay": "2026-12-28",
+ "updated": 1798524990639,
+ "catalogDay": "2026-12-29",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -909,6 +909,49 @@
    "cat": "Fleisch",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/famila/angebote/rindergulasch-aus-der-keule-angebot-73735505/"
+  },
+  {
+   "product": "Gutedel Grauer Burgunder",
+   "price": "2,79 €",
+   "size": "0,75 l",
+   "store": "markant",
+   "cat": "Wein",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
+  },
+  {
+   "product": "Gutedel Grauer Burgunder",
+   "price": "2,79 €",
+   "size": "0,75 l",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
+  },
+  {
+   "product": "Krombacher Pils",
+   "price": "10,99 €",
+   "store": "markant",
+   "cat": "Bier",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
+  },
+  {
+   "product": "Krombacher Pils",
+   "price": "10,99 €",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
+  },
+  {
+   "product": "Jacobs Alu-Kaffee Kapseln",
+   "price": "3,49 €",
+   "size": "104 g",
+   "store": "markant",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
   }
  ]
 }
