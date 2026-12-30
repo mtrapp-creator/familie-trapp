@@ -1,6 +1,6 @@
 {
- "updated": 1798524990639,
- "catalogDay": "2026-12-29",
+ "updated": 1798611414999,
+ "catalogDay": "2026-12-30",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -952,6 +952,223 @@
    "cat": "Katalog",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
+  },
+  {
+   "product": "ALDI Nord Gemischtes Hackfleisch",
+   "price": "3,19 €",
+   "old": "4,49 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Hackfleisch",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
+  },
+  {
+   "product": "Metzgerfrisch Frisches Schweine-Hackfleisch",
+   "price": "2,69 €",
+   "old": "2,79 €",
+   "size": "500 g",
+   "store": "lidl",
+   "cat": "Hackfleisch",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
+  },
+  {
+   "product": "Mövenpick Der Himmlische Bohnenkaffee",
+   "price": "5,99 €",
+   "old": "9,49 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Mövenpick ganze Bohnen",
+   "price": "13,99 €",
+   "old": "16,99 €",
+   "store": "edeka",
+   "cat": "Bohnen Kaffee",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Rougette Ofenkäse",
+   "price": "3,69 €",
+   "old": "5,99 €",
+   "store": "edeka",
+   "cat": "Käse",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Grünländer deutscher Schnittkäse",
+   "price": "1,29 €",
+   "old": "2,69 €",
+   "store": "edeka",
+   "cat": "Käse",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Rougette Ofenkäse",
+   "price": "3,69 €",
+   "old": "5,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Grünländer deutscher Schnittkäse",
+   "price": "1,29 €",
+   "old": "2,69 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Hochland Käse-Sauce",
+   "price": "1,69 €",
+   "old": "2,69 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Le Rustique Raclette-Käse",
+   "price": "ab 3,29 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Bergader Almzeit Weichkäse Minitorte",
+   "price": "1,59 €",
+   "old": "1,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Dr. Oetker Paula",
+   "price": "1,29 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Bauer Fruchtjoghurt",
+   "price": "0,44 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Almette Frischkäsezubereitung",
+   "price": "ab 0,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "McCain Golden Longs",
+   "price": "2,59 €",
+   "old": "4,89 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Thomy Reines Sonnenblumenöl",
+   "price": "1,99 €",
+   "old": "3,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "EDEKA Herzstücke Riesenorangen",
+   "price": "2,99 €",
+   "old": "3,33 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Nutella Brotaufstrich",
+   "price": "3,99 €",
+   "old": "5,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Herta Finesse",
+   "price": "1,11 €",
+   "old": "2,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Mövenpick Der Himmlische Bohnenkaffee",
+   "price": "5,99 €",
+   "old": "9,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "Mövenpick ganze Bohnen",
+   "price": "13,99 €",
+   "old": "16,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
+  },
+  {
+   "product": "ALDI Nord Gemischtes Hackfleisch",
+   "price": "3,19 €",
+   "old": "4,49 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2026-12-31",
+   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
+  },
+  {
+   "product": "Let's Party! Delikatess Frikadellen XXL",
+   "price": "2,99 €",
+   "size": "600 g",
+   "store": "lidl",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
+  },
+  {
+   "product": "Tischfertig Frikadellen",
+   "price": "4,49 €",
+   "old": "4,99 €",
+   "size": "400 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
   }
  ]
 }
