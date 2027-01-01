@@ -1,6 +1,6 @@
 {
- "updated": 1798697803513,
- "catalogDay": "2026-12-31",
+ "updated": 1798784506808,
+ "catalogDay": "2027-01-01",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -189,15 +189,6 @@
    "url": "https://www.prospektangebote.de/anzeigen/angebote/edeka-magazin-3928051"
   },
   {
-   "product": "Deluxe Griechisches Natives Olivenöl Extra Chania Kritis",
-   "price": "6,99 €",
-   "size": "1 l",
-   "store": "lidl",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Angebote/Olivenoel"
-  },
-  {
    "product": "EDEKA Herzstücke Kaffee",
    "price": "14,99 €",
    "size": "850 g",
@@ -213,15 +204,6 @@
    "cat": "Lachs",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-sockeye-wildlachs-angebot-71632161/"
-  },
-  {
-   "product": "Deluxe Griechisches Natives Olivenöl Extra Chania Kritis",
-   "price": "6,99 €",
-   "size": "1 l",
-   "store": "lidl",
-   "cat": "Olivenöl",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Angebote/Olivenoel"
   },
   {
    "product": "Omas Hamburger oder Holsteiner Kartoffelsalat",
@@ -274,16 +256,6 @@
    "cat": "Katalog",
    "until": "2027-01-02",
    "url": "https://www.prospektangebote.de/geschaefte/edeka/angebote/edeka-herzstucke-ingwer-shot-xxl-angebot-71632928/"
-  },
-  {
-   "product": "COMBINO Lasagne",
-   "price": "0,99 €",
-   "old": "1,19 €",
-   "size": "500 g",
-   "store": "lidl",
-   "cat": "Lasagne Sausse",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Angebote/Lasagne"
   },
   {
    "product": "Filet vom Atlantischen Lachs",
@@ -723,77 +695,6 @@
    "url": "https://www.mydealz.de/deals/lidl-filiale-ab-2812-0201-pringles-185-g-fur-133-eur-mit-lidl-plus-ohne-plus-139-eur-statt-uvp-279-eur-2899686"
   },
   {
-   "product": "Zucchini",
-   "price": "1,59 €",
-   "size": "1 kg",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Mini-Gurken",
-   "price": "1,59 €",
-   "size": "500 g",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Rote Zwiebeln",
-   "price": "0,99 €",
-   "size": "1 kg",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Speisemöhren",
-   "price": "1,11 €",
-   "size": "1 kg",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Raclette-Kartoffeln",
-   "price": "1,39 €",
-   "size": "1,5 kg",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Grüne Kiwi (Stück)",
-   "price": "0,22 €",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Helle Tafeltrauben kernlos",
-   "price": "1,99 €",
-   "size": "500 g",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
-   "product": "Limetten",
-   "price": "1,39 €",
-   "size": "4 Stück",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
-  },
-  {
    "product": "Veltins Pilsener (Kasten)",
    "price": "10,99 €",
    "old": "17,99 €",
@@ -954,16 +855,6 @@
    "url": "https://www.prospektangebote.de/anzeigen/angebote/markant-prospekt-3984583"
   },
   {
-   "product": "ALDI Nord Gemischtes Hackfleisch",
-   "price": "3,19 €",
-   "old": "4,49 €",
-   "size": "500 g",
-   "store": "aldi",
-   "cat": "Hackfleisch",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
-  },
-  {
    "product": "Metzgerfrisch Frisches Schweine-Hackfleisch",
    "price": "2,69 €",
    "old": "2,79 €",
@@ -971,184 +862,6 @@
    "store": "lidl",
    "cat": "Hackfleisch",
    "until": "2027-01-02",
-   "url": "https://www.kaufda.de/Angebote/Hackfleisch"
-  },
-  {
-   "product": "Mövenpick Der Himmlische Bohnenkaffee",
-   "price": "5,99 €",
-   "old": "9,49 €",
-   "size": "500 g",
-   "store": "edeka",
-   "cat": "Bohnen Kaffee",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Mövenpick ganze Bohnen",
-   "price": "13,99 €",
-   "old": "16,99 €",
-   "store": "edeka",
-   "cat": "Bohnen Kaffee",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Rougette Ofenkäse",
-   "price": "3,69 €",
-   "old": "5,99 €",
-   "store": "edeka",
-   "cat": "Käse",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Grünländer deutscher Schnittkäse",
-   "price": "1,29 €",
-   "old": "2,69 €",
-   "store": "edeka",
-   "cat": "Käse",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Rougette Ofenkäse",
-   "price": "3,69 €",
-   "old": "5,99 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Grünländer deutscher Schnittkäse",
-   "price": "1,29 €",
-   "old": "2,69 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Hochland Käse-Sauce",
-   "price": "1,69 €",
-   "old": "2,69 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Le Rustique Raclette-Käse",
-   "price": "ab 3,29 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Bergader Almzeit Weichkäse Minitorte",
-   "price": "1,59 €",
-   "old": "1,79 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Dr. Oetker Paula",
-   "price": "1,29 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Bauer Fruchtjoghurt",
-   "price": "0,44 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Almette Frischkäsezubereitung",
-   "price": "ab 0,99 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "McCain Golden Longs",
-   "price": "2,59 €",
-   "old": "4,89 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Thomy Reines Sonnenblumenöl",
-   "price": "1,99 €",
-   "old": "3,49 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "EDEKA Herzstücke Riesenorangen",
-   "price": "2,99 €",
-   "old": "3,33 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Nutella Brotaufstrich",
-   "price": "3,99 €",
-   "old": "5,79 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Herta Finesse",
-   "price": "1,11 €",
-   "old": "2,99 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Mövenpick Der Himmlische Bohnenkaffee",
-   "price": "5,99 €",
-   "old": "9,49 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "Mövenpick ganze Bohnen",
-   "price": "13,99 €",
-   "old": "16,99 €",
-   "store": "edeka",
-   "cat": "Katalog",
-   "until": "2026-12-31",
-   "url": "https://www.kaufda.de/Laboe/EDEKA/p-r107"
-  },
-  {
-   "product": "ALDI Nord Gemischtes Hackfleisch",
-   "price": "3,19 €",
-   "old": "4,49 €",
-   "size": "500 g",
-   "store": "aldi",
-   "cat": "Katalog",
-   "until": "2026-12-31",
    "url": "https://www.kaufda.de/Angebote/Hackfleisch"
   },
   {
@@ -1169,6 +882,16 @@
    "cat": "Katalog",
    "until": "2027-01-02",
    "url": "https://www.kaufda.de/Angebote/Hackfleisch"
+  },
+  {
+   "product": "Metzgerfrisch Frisches Schweine-Hackfleisch",
+   "price": "3,59 €",
+   "old": "3,79 €",
+   "size": "800 g",
+   "store": "lidl",
+   "cat": "Hackfleisch",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/Kiel/Angebote/Hackfleisch"
   }
  ]
 }
