@@ -1,6 +1,6 @@
 {
- "updated": 1798784506808,
- "catalogDay": "2027-01-01",
+ "updated": 1798885000829,
+ "catalogDay": "2027-01-02",
  "sig": "bier|bohnen kaffee|butter|fleisch|hackfleisch|käse|lachs|lasagne sausse|milch|olivenöl|sekt|wein",
  "items": [
   {
@@ -892,6 +892,271 @@
    "cat": "Hackfleisch",
    "until": "2027-01-02",
    "url": "https://www.kaufda.de/Kiel/Angebote/Hackfleisch"
+  },
+  {
+   "product": "Zucchini",
+   "price": "1,59 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Mini-Gurken",
+   "price": "1,59 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Rote Zwiebeln",
+   "price": "0,99 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Speisemöhren",
+   "price": "1,11 €",
+   "size": "1 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Raclette-Kartoffeln",
+   "price": "1,39 €",
+   "size": "1,5 kg",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Grüne Kiwis",
+   "price": "0,22 €",
+   "size": "1 Stück",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Helle Tafeltrauben kernlos",
+   "price": "1,99 €",
+   "size": "500 g",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Limetten",
+   "price": "1,39 €",
+   "size": "4 Stück",
+   "store": "aldi",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/aldi-nord-prospekt-28-12-2026-die-besten-deals-im-ueberblick/"
+  },
+  {
+   "product": "Erdbeeren, Himbeeren oder Brombeeren",
+   "price": "1,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "EDEKA Herzstücke Orangen",
+   "price": "3,33 €",
+   "size": "2 kg",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Rote kernlose Tafeltrauben",
+   "price": "1,99 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Mandarinen mit Blatt",
+   "price": "1,99 €",
+   "size": "750 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Kulturheidelbeeren",
+   "price": "3,99 €",
+   "size": "300 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "EDEKA Bio Zitronen",
+   "price": "1,11 €",
+   "size": "500 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Weltmeisterbrot",
+   "price": "1,79 €",
+   "size": "750 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Schäfer's Frischlinge 5er-Tüte",
+   "price": "3,45 €",
+   "size": "5 Stück",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Schäfer's Ährengold",
+   "price": "3,25 €",
+   "size": "750 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Balkan-Fladenbrot",
+   "price": "0,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Haribo Fruchtgummi und Lakritz Dose",
+   "price": "3,49 €",
+   "size": "660/875 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Balisto Schokoladenriegel",
+   "price": "1,99 €",
+   "size": "148 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Knoppers Minis",
+   "price": "1,99 €",
+   "size": "200 g",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Treets",
+   "price": "1,79 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "funny-frisch Chips",
+   "price": "1,49 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Super Dickmann's",
+   "price": "1,59 €",
+   "size": "9 Stück",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Beck's Pilsener Kasten",
+   "price": "10,99 €",
+   "size": "24x0,33 l / 20x0,5 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Red Bull Energy Drink",
+   "price": "0,79 €",
+   "size": "0,25 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Bitburger Premium Pils Kasten",
+   "price": "10,99 €",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Spaten Münchner Hell Kasten",
+   "price": "13,99 €",
+   "size": "20x0,5 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Booster Energy-Drink",
+   "price": "1,11 €",
+   "size": "1,5 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
+  },
+  {
+   "product": "Coca-Cola Glas Kasten",
+   "price": "8,49 €",
+   "size": "6x1 l",
+   "store": "edeka",
+   "cat": "Katalog",
+   "until": "2027-01-02",
+   "url": "https://www.kaufda.de/insights/edeka-prospekt-28-12-2026-das-beste-zum-jahresabschluss/"
   }
  ]
 }
